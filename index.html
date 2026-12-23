@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c6a48">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Golf Mentor">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<title>Golf Mentor</title>
+<style>
+@font-face{font-family:Yard;src:url(data:font/woff2;base64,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) format("woff2");font-weight:600}
+/* range colours: turf for the bay, line yellow for "me", ink on white so it reads in sunlight */
+:root{--turf:#0c6a48;--turf2:#0a5a3d;--ink:#11231c;--soft:#4c5f57;--rule:#cfd9d4;--wash:#edf3f0;--white:#fff;--me:#ffcf33;
+ --good:#0b7a4b;--warn:#9a6200;--bad:#c22f27;--warnbg:#fff3d6;
+ --bg:var(--white);--panel2:var(--wash);--line:var(--rule);--text:var(--ink);--muted:var(--soft);--accent2:var(--turf);--pink:#c21d8f;
+ --safe-t:env(safe-area-inset-top);--safe-b:env(safe-area-inset-bottom);--nav:64px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--white);color:var(--ink);font:16px/1.55 "SamsungOneKorean","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}button,label[for],summary{cursor:pointer}
+:focus-visible{outline:3px solid #1b66d1;outline-offset:2px}
+.num{font-family:Yard,sans-serif;font-weight:600;line-height:1}
+.hidden{display:none!important}
+.screen{display:none;max-width:600px;margin:0 auto;padding:calc(var(--safe-t) + 14px) 18px calc(var(--safe-b) + 28px)}
+.screen.on{display:block}
+body.tabs-on .screen{padding-bottom:calc(var(--safe-b) + var(--nav) + 24px)}
+h1{font-size:25px;line-height:1.25;margin:0;font-weight:800;letter-spacing:-.4px}
+h2,h3{font-size:18px;line-height:1.35;margin:0 0 4px;font-weight:800}
+.sub{color:var(--soft);font-size:14.5px}
+.top{display:flex;align-items:center;gap:6px;min-height:48px;margin:0 0 6px -10px}
+.back{border:0;background:none;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;flex:none}.back svg{width:26px;height:26px}
+/* sections are separated by a rule, not boxed */
+.card{border-top:1px solid var(--rule);padding:20px 0 4px;margin:20px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border:0;border-radius:10px;padding:10px 16px;font-size:17px;font-weight:700;color:#fff;background:var(--turf);margin:10px 0 0;text-align:center}
+.btn:active{background:var(--turf2)}
+.btn.alt{background:var(--wash);color:var(--ink)}.btn.alt:active{background:var(--rule)}
+.btn.small{min-height:48px;font-size:15px}.btn:disabled{opacity:.4}
+.btn svg{width:22px;height:22px;flex:none}
+.pair,.dgrid,.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair .btn{margin-top:0}.pair{margin-top:10px}
+.row{display:flex;gap:10px;align-items:center}
+.seg{display:flex;border-radius:10px;background:var(--wash);padding:4px}
+.seg button{flex:1;border:0;border-radius:7px;min-height:44px;padding:4px 6px;background:none;color:var(--soft);font-weight:700;font-size:15.5px}
+.seg button.on{background:var(--white);color:var(--ink);box-shadow:0 0 0 2px var(--turf)}
+.pick{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;margin-top:12px}.pick>span{font-weight:700;font-size:15px}
+.chip{font-size:14px;color:var(--soft)}.chip.ok{color:var(--good)}.chip.err{color:var(--bad);font-weight:700}
+ul.guide{margin:6px 0 0;padding-left:20px;font-size:15.5px;line-height:1.6}ul.guide li{margin:4px 0}
+input[type=checkbox]{width:24px;height:24px;accent-color:var(--turf);margin:0;flex:none}
+/* ---- the bay: choose where the phone stands ---- */
+#home{padding-top:0;max-width:none;padding-left:0;padding-right:0}
+.bay{position:relative;background:var(--turf);color:#fff;padding:calc(var(--safe-t) + 14px) 18px 0;overflow:hidden}
+.bay h1{font-size:23px}
+.bay .chip{color:#d5ebe0;display:block;margin-top:2px}.bay .chip.err{color:#ffd9d6}
+.map{position:relative;width:100%;max-width:440px;aspect-ratio:360/250;margin:6px auto 0}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+body.left .map svg{transform:scaleX(-1)}
+.map .tag{position:absolute;font-size:14px;font-weight:700;line-height:1.3;color:#fff}
+.map .go{right:0;top:12%;text-align:right}body.left .map .go{right:auto;left:0;text-align:left}
+.spot{position:absolute;border:2px solid #fff;background:var(--turf2);color:#fff;border-radius:10px;min-width:92px;min-height:58px;padding:6px 8px;font-weight:800;font-size:16px;line-height:1.25}
+.spot small{display:block;font-size:13px;font-weight:600}
+.spot.on{background:var(--me);border-color:var(--me);color:var(--ink)}
+.spot[data-view=side]{left:0;top:36%}body.left .spot[data-view=side]{left:auto;right:0}
+.spot[data-view=front]{left:50%;bottom:2%;transform:translateX(-50%)}
+.cone{opacity:0}body[data-v=side] .cone.s,body[data-v=front] .cone.f{opacity:.34}
+.setup{max-width:600px;margin:0 auto;padding:14px 18px 0}
+.setup>.btn{margin-top:18px;min-height:62px;font-size:19px}
+/* ---- tabs ---- */
+#nav{position:fixed;left:0;right:0;bottom:0;display:none;background:var(--white);border-top:1px solid var(--rule);padding-bottom:var(--safe-b);z-index:4}
+body.tabs-on #nav{display:flex;justify-content:center}
+#nav button{flex:1;max-width:150px;border:0;background:none;min-height:var(--nav);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13.5px;font-weight:700;color:var(--soft)}
+#nav svg{width:25px;height:25px}#nav button.on{color:var(--turf);box-shadow:inset 0 3px 0 var(--turf)}
+/* ---- analysing ---- */
+.bar{height:12px;background:var(--wash);border-radius:6px;overflow:hidden;margin:14px 0}.bar i{display:block;height:100%;width:0;background:var(--turf);transition:width .2s}
+#anaCanvas,#viewCanvas{display:block;margin:0 auto;max-width:100%;max-height:66vh;background:#0b1511;border-radius:10px}
+/* ---- result ---- */
+.verdict{display:flex;gap:16px;align-items:flex-start;margin:6px 0 16px}
+.board{flex:none;min-width:84px;background:var(--turf);color:#fff;border-radius:8px;padding:9px 10px 8px;text-align:center}
+.board .num{font-size:50px;display:block}.board small{font-size:13px;font-weight:700}
+#headline{font-size:20px;font-weight:800;line-height:1.35}#headsub{color:var(--ink);font-size:16px;margin-top:4px}
+.tabs{display:flex;margin:12px 0 0;border-bottom:1px solid var(--rule)}
+.tabs button{flex:1;border:0;background:none;min-height:48px;padding:0 2px;font-weight:700;font-size:15px;color:var(--soft)}
+.tabs button.on{color:var(--ink);box-shadow:inset 0 -4px 0 var(--turf)}
+.nudge{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.nudge button{border:0;border-radius:10px;background:var(--wash);width:72px;height:48px;font-size:19px}.nudge button:disabled{opacity:.35}
+.legend{font-size:14px;color:var(--soft);display:flex;gap:6px 14px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.legend i{display:inline-block;width:18px;height:5px;border-radius:2px;vertical-align:middle;margin-right:5px;box-shadow:0 0 0 1px #0003}
+.legend label{display:flex;align-items:center;gap:8px;min-height:44px;margin-left:auto;color:var(--ink);font-weight:600}
+.tempo{display:flex;height:44px;border-radius:8px;overflow:hidden;font-weight:700;font-size:14.5px}
+.tempo div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.item{display:flex;gap:12px;padding:13px 0;border-top:1px solid var(--rule)}.item:first-child{border-top:0}
+.dot{width:14px;height:14px;border-radius:50%;margin-top:5px;flex:none}
+.t{font-weight:700;font-size:16.5px}.v{font-size:14.5px;color:var(--soft)}.m{font-size:16px;margin-top:4px}.d{font-size:15.5px;margin-top:6px;padding:9px 12px;background:var(--wash);border-radius:8px}
+.jr{border-top:1px solid var(--rule)}.jr:first-child{border-top:0}
+.jr summary{display:flex;align-items:center;gap:12px;min-height:54px;list-style:none;font-weight:700;font-size:16.5px}.jr summary::-webkit-details-marker{display:none}
+.jr summary .dot{margin:0}.jr summary em{margin-left:auto;font-style:normal;font-size:14.5px;white-space:nowrap}
+.jr summary:after{content:"";width:9px;height:9px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg) translate(-2px,-2px);flex:none;margin:0 4px}.jr[open] summary:after{transform:rotate(225deg)}
+.jr .in{padding:0 0 16px 26px}
+.warn{background:var(--warnbg);border-radius:8px;padding:12px 14px;font-size:15.5px;margin:12px 0}
+.wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.wrap button{border:0;background:var(--wash);border-radius:8px;padding:0 14px;min-height:48px;font-size:15.5px;font-weight:700}.wrap button.on{background:var(--turf);color:#fff}
+.ftip{border-top:1px solid var(--rule);padding:14px 0 10px}.ftip:first-of-type{border-top:0}
+#graph{width:100%;height:150px;display:block;margin-top:8px}.tc{width:100%;height:180px;display:block;margin-top:6px}
+summary{font-weight:700;min-height:48px;display:flex;align-items:center;list-style:none}summary::-webkit-details-marker{display:none}
+details:not(.jr)>summary:after{content:"";width:9px;height:9px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg);margin:-4px 8px 0 auto}details[open]:not(.jr)>summary:after{transform:rotate(225deg);margin-top:4px}
+/* ---- forms ---- */
+.grid label,.ulab,.dlab{font-size:14.5px;color:var(--ink);font-weight:600;display:flex;flex-direction:column;justify-content:flex-end}
+.grid input,.dsel,.dth input{width:100%;margin-top:5px;background:#fff;border:1.5px solid #8b9b94;border-radius:8px;padding:8px 11px;font-size:17px;min-height:50px;font-weight:500}
+.set{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;font-weight:600}.set+.set{border-top:1px solid var(--rule)}.set .seg{width:210px;flex:none}.set .dsel{width:210px;flex:none;margin:0}
+/* ---- history ---- */
+.hist{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);font-size:14.5px;color:var(--soft)}.hist:first-child{border-top:0}
+.hist img{width:52px;height:70px;object-fit:cover;border-radius:6px;background:var(--turf2);flex:none}.hist b{display:block;color:var(--ink);font-size:16px}
+.hist .s,.srow strong{margin-left:auto;font:600 32px/1 Yard,sans-serif;color:var(--ink)}
+.srow{display:flex;width:100%;align-items:center;gap:14px;background:none;border:0;border-top:1px solid var(--rule);padding:10px 0;text-align:left;font-size:16.5px;font-weight:700;min-height:62px}.srow:first-child{border-top:0}
+.srow>b{font:600 22px/1 Yard,sans-serif;color:var(--soft);width:22px}.srow small{display:block;color:var(--soft);font-weight:500;font-size:14px}
+/* ---- live: read from 3 m away; the frame colour is the message ---- */
+#live{position:fixed;inset:0;background:#000;color:#fff;z-index:6;padding:0;max-width:none}
+#live .fill{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#live:after{content:"";position:absolute;inset:0;border:14px solid var(--f,#ffcf33);pointer-events:none}
+#live[data-s=READY]{--f:#22d17f}#live[data-s=BACK],#live[data-s=POST]{--f:#22d17f}#live[data-s=REST]{--f:#fff}
+#live .gl{position:absolute;left:50%;top:11%;height:68%;transform:translateX(-50%);opacity:.7}
+#live[data-s=READY] .gl,#live[data-s=BACK] .gl,#live[data-s=POST] .gl,#live[data-s=REST] .gl{opacity:0}
+.ltop{position:absolute;left:14px;right:14px;top:14px;padding:calc(var(--safe-t) + 8px) 12px 10px;display:flex;align-items:center;gap:12px;background:#000a;z-index:1}
+#liveState{font-size:26px;font-weight:800;color:var(--f,#ffcf33)}#live[data-s=READY] #liveState,#live[data-s=BACK] #liveState,#live[data-s=POST] #liveState{color:#22d17f}#live[data-s=REST] #liveState{color:#fff}
+#liveCnt{font-size:18px;font-weight:700}
+.ltop button{margin-left:auto;border:0;border-radius:10px;background:#fff;color:var(--ink);font-size:17px;font-weight:800;padding:0 20px;min-height:52px}
+.lbot{position:absolute;left:14px;right:14px;bottom:14px;padding:16px 16px calc(var(--safe-b) + 18px);background:#000c;text-align:center}
+#liveSay{font-size:31px;font-weight:800;line-height:1.32}#liveTip{font-weight:700;color:#ffcf33;font-size:18px}#liveTip:empty{display:none}
+/* ---- developer ---- */
+.devonly{display:none}body.dev .devonly{display:flex}
+#verLabel{padding:12px 6px;user-select:none;-webkit-user-select:none;font-weight:700}
+.dth{display:grid;grid-template-columns:minmax(0,1fr) 78px 78px;gap:10px;align-items:center;margin-top:8px;font-size:15px}.dth.h{color:var(--soft)}.dth input{margin:0}
+.dtab{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0 14px}.dtab td{padding:8px 4px;border-top:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}.dtab td:first-child{color:var(--soft);width:42%}
+#devLog{max-height:190px;overflow:auto;background:var(--wash);border-radius:8px;padding:10px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+#toast{position:fixed;left:50%;bottom:calc(var(--safe-b) + var(--nav) + 14px);transform:translateX(-50%);width:max-content;max-width:88vw;background:var(--ink);color:#fff;font-size:15.5px;font-weight:700;border-radius:8px;padding:12px 18px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s;z-index:9}#toast.on{opacity:1;visibility:visible;transition:opacity .2s}
+@media(max-width:359px){.screen{padding-left:14px;padding-right:14px}.set .seg,.set .dsel{width:170px}.spot{min-width:80px;font-size:15px}.tabs button{font-size:14px}}
+/* tablets and sideways phones: picture on the left, words on the right */
+@media(min-width:800px),(orientation:landscape) and (min-width:640px){
+ .screen{max-width:760px}
+ #home.on{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:calc(100vh - var(--nav));align-items:stretch;padding-bottom:0}
+ #home .setup{align-self:center;width:100%;max-width:480px;padding-bottom:calc(var(--nav) + 24px)}.map{max-width:min(520px,calc((100vh - 170px)*1.44))}
+ #result{max-width:1080px}#result .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px}#result .pic{position:sticky;top:12px;align-self:start}#result .txt>.card:first-child{margin-top:0;border-top:0;padding-top:0}
+ #viewCanvas{max-height:62vh}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ PRACTICE (start) ============ -->
+<section id="home" class="screen on">
+  <div class="bay">
+    <h1>폰을 어디에 놓을까요?</h1>
+    <span id="engineChip" class="chip">분석 엔진 준비 중…</span>
+    <div class="map" id="viewSeg">
+      <svg viewBox="0 40 360 250" aria-hidden="true">
+        <path class="cone s" d="M70 152 L330 74 L330 230Z" fill="#ffcf33"/><path class="cone f" d="M180 236 L80 60 L280 60Z" fill="#ffcf33"/>
+        <rect x="128" y="62" width="104" height="112" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/>
+        <path d="M214 160 H338" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 6"/>
+        <path d="M340 164 V122 l-22 9 22 9" fill="#fff" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="180" cy="98" rx="33" ry="14" fill="#fff"/><path d="M158 104 L180 136 L202 104" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="180" cy="101" r="11" fill="#11231c"/>
+        <path d="M180 136 L196 157" stroke="#11231c" stroke-width="3"/><circle cx="204" cy="160" r="5.5" fill="#fff"/>
+      </svg>
+      <span class="tag go">공이 가는 쪽<br>폰·사람 금지</span>
+      <button class="spot" data-view="side">측면<small>3~4m</small></button>
+      <button class="spot" data-view="front">정면<small>3~4m</small></button>
+    </div>
+  </div>
+  <div class="setup">
+    <div class="pick"><span>클럽</span><div class="seg" id="refSeg"><button data-ref="iron" class="on">아이언</button><button data-ref="driver">드라이버</button></div></div>
+    <div class="pick"><span>비교</span><div class="seg" id="cmpSeg"><button data-cmp="pro">참고 스윙</button><button data-cmp="best">내 베스트</button></div></div>
+    <div class="sub" id="cmpNote" style="margin:6px 0 0 68px"></div>
+    <button class="btn" id="liveOpen">음성 코칭 시작</button>
+    <div class="pair"><label class="btn alt" for="pickFile">영상 고르기</label><label class="btn alt" for="shootFile">바로 찍기</label></div>
+    <input id="pickFile" type="file" accept="video/*" class="hidden"><input id="shootFile" type="file" accept="video/*" capture="environment" class="hidden">
+    <details style="margin-top:12px"><summary>영상 잘 찍는 법</summary><ul class="guide">
+      <li>폰은 세로로, 손 높이에 세웁니다.</li><li>머리부터 발끝까지 나오게 합니다.</li><li>혼자, 한 영상에 스윙 한 번만 찍습니다.</li><li>앞뒤 1~2초만 남기고 자르면 빨라집니다.</li></ul></details>
+  </div>
+</section>
+
+<!-- ============ ANALYZE ============ -->
+<section id="analyze" class="screen">
+  <h1>스윙을 읽고 있습니다</h1>
+  <div class="bar"><i id="anaBar"></i></div>
+  <div class="sub" id="anaMsg" style="margin-bottom:12px">영상을 읽고 있습니다</div>
+  <canvas id="anaCanvas"></canvas>
+  <button class="btn alt" id="cancelBtn">취소</button>
+</section>
+
+<!-- ============ RESULT ============ -->
+<section id="result" class="screen">
+  <div class="top"><button class="back" id="homeBtn" aria-label="뒤로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></button><h1>분석 결과</h1></div>
+  <div class="sub" id="resMeta"></div>
+  <div class="cols"><div class="pic">
+    <div class="verdict"><div class="board"><span class="num" id="scoreNum">-</span><small>점</small></div><div><div id="headline"></div><div id="headsub"></div></div></div>
+    <div id="warnBox"></div>
+    <canvas id="viewCanvas"></canvas>
+    <div class="tabs" id="phaseTabs"><button data-k="addr" class="on">어드레스</button><button data-k="top">탑</button><button data-k="imp">임팩트</button><button data-k="fin">피니시</button></div>
+    <div class="nudge"><button id="prevF" aria-label="앞 장면">◀</button><span class="sub" id="frameInfo"></span><button id="nextF" aria-label="다음 장면">▶</button></div>
+    <div class="legend"><span><i style="background:#ffcf33"></i>나</span><span><i style="background:#fff"></i>비교</span><span><i style="background:#ff5fd2"></i>처음 머리 높이</span><label><input type="checkbox" id="ghostChk" checked>겹쳐보기</label></div>
+    <div class="sub" id="nudgeTip"></div>
+  </div><div class="txt">
+    <div class="card"><h2>판정</h2><div id="items"></div></div>
+    <div class="card"><h2>템포</h2><div class="tempo" id="tempoBar" style="margin-top:10px"></div><div class="sub" id="tempoTxt" style="margin-top:8px"></div></div>
+    <div class="card"><h2>공은 어떻게 갔나요?</h2><div class="wrap" id="shotSeg"></div><div id="shotOut"></div></div>
+    <div class="card"><h2>손과 머리의 움직임</h2><canvas id="graph"></canvas><div class="legend"><span><i style="background:var(--turf)"></i>손 높이</span><span><i style="background:var(--pink)"></i>머리 높이</span></div><div class="sub">세로선은 시작, 탑, 임팩트, 피니시입니다.</div></div>
+    <div class="card">
+      <details id="screenDet"><summary>스크린 골프 수치 넣기</summary><div class="grid" style="margin-bottom:8px">
+        <label>비거리 (m)<input inputmode="decimal" data-s="dist"></label><label>볼스피드 (m/s)<input inputmode="decimal" data-s="ballSpeed"></label>
+        <label>발사각 (°)<input inputmode="decimal" data-s="launch"></label><label>백스핀 (rpm)<input inputmode="decimal" data-s="spin"></label>
+        <label>좌우각 (°)<input inputmode="decimal" data-s="side"></label><label>클럽스피드 (m/s)<input inputmode="decimal" data-s="clubSpeed"></label></div></details>
+      <button class="btn" id="saveBtn">기록 저장</button>
+      <div class="pair"><button class="btn alt" id="bestBtn">내 베스트로 등록</button><button class="btn alt" id="aiBtn">AI 질문 글 복사</button></div>
+      <button class="btn alt devonly" id="devOpen2">개발자 모드</button>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ LIVE COACHING ============ -->
+<section id="livePre" class="screen">
+  <div class="top"><button class="back" id="preBack" aria-label="뒤로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></button><h1>치기 전에 확인하세요</h1></div>
+  <ul class="guide" style="font-size:17px"><li>폰을 <b>세로로</b>, <b>손 높이</b>에 세웠습니다.</li><li id="prePos"></li><li>화면에 <b>나 혼자</b>, 머리부터 발끝까지 나옵니다.</li><li><b>공이 가는 쪽</b>에 폰도 사람도 없습니다.</li></ul>
+  <button class="btn alt" id="voiceTest" style="margin-top:20px">소리 시험</button>
+  <div class="sub" style="margin-top:8px">안 들리면 미디어 음량을 올리고 무음 모드를 풀어 주세요.</div>
+  <button class="btn" id="liveStart" style="min-height:64px;font-size:20px;margin-top:22px">코칭 시작</button>
+</section>
+<section id="live" class="screen" data-s="IDLE">
+  <video id="cam" class="fill" muted playsinline autoplay></video><canvas id="liveCv" class="fill"></canvas>
+  <svg class="gl" viewBox="0 0 200 420" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"><circle cx="112" cy="34" r="25"/><path d="M96 62 C62 82 58 120 60 168 C48 190 52 214 62 226 L74 300 L64 392 L118 392 L104 300 L104 222 C116 200 112 178 108 160 L138 206 L150 198 L132 132 C132 100 126 76 118 62Z"/></svg>
+  <svg class="gl gf" viewBox="0 0 200 420" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 7"><circle cx="100" cy="32" r="24"/><path d="M62 66 Q100 56 138 66 L122 176 L108 200 L92 200 L78 176Z"/><path d="M70 180 L58 392 M94 206 L84 392 M130 180 L142 392 M106 206 L116 392"/></svg>
+  <div class="ltop"><span id="liveState"></span><span id="liveCnt"></span><button id="liveStop">끝내기</button></div>
+  <div class="lbot"><div id="liveTip"></div><div id="liveSay" aria-live="polite"></div></div>
+</section>
+<section id="liveSum" class="screen">
+  <div class="top"><button class="back" id="sumHome" aria-label="뒤로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></button><h1>이번 연습</h1></div>
+  <div id="sumHead"></div>
+  <div class="card"><h2>스윙별 결과</h2><div id="sumList"></div></div>
+  <button class="btn" id="sumSave">이번 연습 저장</button>
+</section>
+
+<!-- ============ RECORDS ============ -->
+<section id="trend" class="screen">
+  <h1>기록</h1>
+  <div class="pick"><span>클럽</span><div class="seg" id="trRef"><button data-tr="iron">아이언</button><button data-tr="driver">드라이버</button></div></div>
+  <div class="pick"><span>방향</span><div class="seg" id="trView"><button data-tv="side">측면</button><button data-tv="front">정면</button></div></div>
+  <div class="sub" id="trNone" style="margin-top:20px">이 조건으로 저장한 기록이 없습니다. 분석한 뒤 「기록 저장」을 누르면 그래프가 그려집니다.</div>
+  <div id="trBody">
+    <div class="card" id="trScoreBox"><h2>점수</h2><canvas id="trScore" class="tc"></canvas></div>
+    <div class="card"><h2>템포</h2><canvas id="trTempo" class="tc"></canvas><div class="sub">점선은 3 : 1입니다.</div></div>
+    <div class="card"><h2>자주 나온 문제</h2><div id="trItems"></div></div>
+  </div>
+  <div class="card"><h2>지난 기록</h2><div id="histList" class="sub"></div></div>
+</section>
+
+<!-- ============ CLUBS ============ -->
+<section id="fit" class="screen">
+  <h1>내 클럽</h1>
+  <div class="sub">몸에 맞는지 어림잡아 보고, 못 바꿀 때 서는 법을 알려 줍니다. 모르는 칸은 비워 두세요.</div>
+  <div class="card"><h2>내 몸</h2><div class="grid"><label>키 (cm, 필수)<input id="fH" inputmode="decimal"></label><label>손목에서 바닥 (cm)<input id="fW" inputmode="decimal"></label></div>
+    <div class="sub" style="margin-top:8px">신발을 신고 편하게 서서 손목 주름부터 바닥까지 잽니다. 몸무게는 계산에 쓰지 않아 묻지 않습니다.</div></div>
+  <div class="card"><h2>클럽</h2><div class="grid">
+    <label>7번 아이언 (인치)<input id="fI" inputmode="decimal"></label><label>드라이버 (인치)<input id="fD" inputmode="decimal"></label>
+    <label class="ulab">아이언 라이각<select class="dsel" id="fL"><option value="-2">2° 누움</option><option value="-1">1° 누움</option><option value="0">표준·모름</option><option value="1">1° 섬</option><option value="2">2° 섬</option></select></label>
+    <label class="ulab">드라이버 샤프트<select class="dsel" id="fF"><option value="">모름</option><option>L</option><option>A</option><option>R</option><option>SR</option><option>S</option><option>X</option></select></label>
+    <label style="grid-column:1/-1">드라이버 헤드스피드 (m/s)<input id="fS" inputmode="decimal"></label></div>
+    <div class="sub" style="margin-top:8px">길이는 그립 끝에서 헤드 바닥까지이며 cm로 넣어도 됩니다. 헤드스피드는 스크린 골프의 클럽스피드입니다.</div>
+    <button class="btn" id="fitGo">점검하기</button></div>
+  <div id="fitOut"></div>
+  <div class="card"><details><summary>공으로 라이각 확인하기</summary><ul class="guide">
+    <li>공에 보드마카로 세로 선을 긋고, 선이 타깃을 보게 놓고 7번 아이언으로 칩니다.</li><li>페이스에 찍힌 선이 홈과 직각이면 라이각이 맞습니다.</li><li>선 위쪽이 토우(앞쪽)로 기울면 클럽이 서 있는 것, 힐(뒤쪽)로 기울면 누운 것입니다.</li><li>3~5번 쳐서 같은 방향으로 나오는지 봅니다.</li></ul></details>
+    <div class="sub">이 점검은 출발점입니다. 클럽을 사거나 고치기 전에는 피팅 매장에서 직접 쳐 보고 정하세요.</div></div>
+</section>
+
+<!-- ============ SETTINGS ============ -->
+<section id="settings" class="screen">
+  <h1>설정</h1>
+  <div class="card"><h2>코칭</h2>
+    <div class="set"><span>치는 손</span><div class="seg" id="handSeg"><button data-hand="R">오른손</button><button data-hand="L">왼손</button></div></div>
+    <label class="set">말로 듣기<input type="checkbox" id="voiceChk"></label>
+    <label class="set">스윙 인식<select class="dsel" id="sensSel"><option value="normal">보통 스윙만</option><option value="soft">약한 스윙도</option></select></label></div>
+  <div class="card"><h2>내 자료</h2><div class="sub">기록과 설정은 이 폰에만 있습니다. 폰을 바꾸기 전에 내보내세요. 영상은 들어가지 않습니다.</div>
+    <div class="pair"><button class="btn alt" id="dataOut">내보내기</button><label class="btn alt" for="dataIn">가져오기</label></div>
+    <input id="dataIn" type="file" accept=".json,application/json" class="hidden"><button class="btn alt" id="histClear">기록 모두 지우기</button></div>
+  <div class="card"><h2>앱</h2><div class="row" style="justify-content:space-between"><span>Golf Mentor <span id="verLabel"></span></span></div>
+    <button class="btn alt" id="updBtn">업데이트 확인</button><button class="btn alt devonly" id="devOpen">개발자 모드</button>
+    <div class="sub" style="margin-top:14px">Jun's Golf Mentor v0.1을 바탕으로 만들었습니다. 연습 참고용입니다.</div></div>
+</section>
+
+<!-- ============ DEVELOPER ============ -->
+<section id="dev" class="screen">
+  <div class="top"><button class="back" id="devBack" aria-label="뒤로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></button><h1>개발자 모드</h1></div>
+  <div class="sub">여기서 바꾼 값은 이 기기에만 저장됩니다.</div>
+  <div class="card"><h2>판정 기준값</h2><div class="sub">비교 대상과의 차이가 이 값을 넘으면 색이 바뀝니다.</div>
+    <div class="dth h"><span>항목</span><span>노랑</span><span>빨강</span></div><div id="devTh"></div>
+    <div class="dth"><span>기준 템포 (□ : 1)</span><span></span><input id="devTempo" inputmode="decimal" aria-label="기준 템포"></div>
+    <div class="dgrid" style="margin-top:10px"><button class="btn small" id="thSave" style="margin:0">적용</button><button class="btn alt small" id="thReset" style="margin:0">처음 값으로</button></div></div>
+  <div class="card"><h2>참고 스윙 바꾸기</h2><div class="sub" id="refState"></div>
+    <div class="dgrid"><button class="btn small" data-mkref="iron">아이언으로 등록</button><button class="btn small" data-mkref="driver">드라이버로 등록</button></div>
+    <div class="dgrid"><button class="btn alt small" data-rsref="iron">아이언 되돌리기</button><button class="btn alt small" data-rsref="driver">드라이버 되돌리기</button></div></div>
+  <div class="card"><h2>분석 설정</h2><div class="dgrid"><label class="dlab">분석 해상도<select class="dsel" id="cfgSide"><option value="480">480 (빠름)</option><option value="720">720 (기본)</option><option value="1080">1080 (정밀)</option></select></label><label class="dlab">처리 장치<select class="dsel" id="cfgDel"><option value="auto">자동 (기본)</option><option value="CPU">CPU만</option></select></label></div>
+    <label class="row" style="margin-top:12px;min-height:48px"><input type="checkbox" id="cfgNum">관절 번호·인식률 표시</label></div>
+  <div class="card"><h2>측정값·진단</h2><table class="dtab"><tbody id="devDiag"></tbody></table><b>오류 기록</b><div id="devLog"></div><button class="btn alt" id="diagCopy">진단 내용 복사</button></div>
+  <button class="btn alt" id="devOff" style="margin-top:24px">개발자 모드 끄기</button>
+</section>
+
+<nav id="nav" aria-label="메뉴">
+  <button data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V3l10 4.5L7 12"/><path d="M3 21h9"/><circle cx="18" cy="19.5" r="1.8" fill="currentColor"/></svg>연습</button>
+  <button data-go="trend" id="trendOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v16h18"/><path d="M7 15l4-5 4 3 5-7"/></svg>기록</button>
+  <button data-go="fit" id="fitOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2L9 17"/><path d="M9 17c-1 3-4 4-6 3 0-3 2-4 6-3z" fill="currentColor"/><path d="M14 21h7"/></svg>내 클럽</button>
+  <button data-go="settings" id="setOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="2.6"/><circle cx="9" cy="17" r="2.6"/></svg>설정</button>
+</nav>
+<div id="toast" role="status"></div>
+
+<video id="vid" muted playsinline preload="auto" class="hidden"></video>
+
+<script type="module">
+const VERSION = '0.5';
+const TV_VER = '1.5.0';
+const CDN = `https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${TV_VER}`;
+const MODEL_URL = 'https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task';
+// same model file mirrored on jsdelivr (used when Google storage is blocked, e.g. inside an in-app preview)
+const MODEL_URL_ALT = 'https://cdn.jsdelivr.net/npm/@yosefsabag/mediapipe-pose@0.5.3/assets/pose_landmarker_full.task';
+const HIST_KEY = 'jgm-history-v1';
+const RATE = 1;            // max playback speed while analysing (lowered automatically on slow phones)
+const DEV_KEY = 'jgm-dev-v1';
+/* error log kept in memory for the developer screen */
+const LOG = [];
+function logLine(kind, a) {
+  const s = [...a].map(x => x instanceof Error ? x.name + ': ' + x.message : typeof x === 'object' ? (() => { try { return JSON.stringify(x); } catch (e) { return String(x); } })() : String(x)).join(' ');
+  LOG.push(new Date().toTimeString().slice(0, 8) + ' ' + kind + ' ' + s.slice(0, 300)); if (LOG.length > 60) LOG.shift();
+}
+for (const [k, n] of [['warn', '경고'], ['error', '오류']]) { const o = console[k].bind(console); console[k] = (...a) => { logLine(n, a); o(...a); }; }
+window.addEventListener('error', e => logLine('오류', [e.message, (e.filename || '').split('/').pop() + ':' + e.lineno]));
+window.addEventListener('unhandledrejection', e => logLine('오류', [e.reason]));
+
+/* ---------- reference swings: posture values measured from the side-view reference videos (iron / driver).
+   tempo uses the widely cited tour average 3:1 because the reference clips are edited slow motion. ---------- */
+const REFS = /*REFS_START*/{"iron":{"label":"아이언","tempo":3.0,"headTopDy":-8.4,"headImpDy":4.2,"headImpDx":-11.2,"hipImpDx":-3.1,"spineDelta":-0.9,"poses":{"addr":[[0.993,-0.786],[1.045,-0.851],[1.047,-0.855],[1.048,-0.861],[1.029,-0.871],[1.02,-0.888],[1.011,-0.908],[0.98,-0.917],[0.931,-0.981],[0.931,-0.769],[0.91,-0.788],[0.783,-0.655],[0.441,-0.923],[0.687,-0.194],[0.316,-0.349],[0.602,0.219],[0.433,0.161],[0.606,0.34],[0.453,0.31],[0.606,0.339],[0.515,0.303],[0.595,0.29],[0.513,0.259],[0.127,0.038],[-0.134,-0.039],[0.354,0.691],[0.162,0.769],[0.128,1.468],[0.031,1.594],[0.006,1.589],[-0.084,1.725],[0.446,1.685],[0.382,1.784]],"top":[[0.917,-0.879],[0.993,-0.887],[1.006,-0.867],[1.017,-0.851],[0.965,-0.934],[0.958,-0.946],[0.951,-0.956],[1.001,-0.824],[0.906,-0.943],[0.886,-0.78],[0.855,-0.849],[0.801,-0.569],[0.422,-0.93],[0.552,-0.753],[-0.027,-0.871],[0.469,-1.195],[0.327,-1.219],[0.393,-1.307],[0.36,-1.325],[0.425,-1.321],[0.376,-1.33],[0.464,-1.282],[0.376,-1.29],[0.101,0.065],[-0.169,-0.018],[0.386,0.71],[0.109,0.755],[0.132,1.43],[0.022,1.57],[0.022,1.547],[-0.08,1.708],[0.465,1.635],[0.344,1.752]],"imp":[[0.887,-0.737],[0.928,-0.8],[0.927,-0.806],[0.927,-0.815],[0.912,-0.818],[0.902,-0.834],[0.89,-0.854],[0.857,-0.889],[0.81,-0.93],[0.813,-0.724],[0.798,-0.739],[0.635,-0.759],[0.417,-0.813],[0.744,-0.281],[0.318,-0.201],[0.831,0.152],[0.727,0.201],[0.85,0.276],[0.781,0.348],[0.845,0.287],[0.818,0.341],[0.828,0.243],[0.801,0.289],[0.05,-0.068],[-0.098,-0.059],[0.359,0.669],[0.345,0.686],[0.148,1.404],[0.109,1.479],[0.028,1.513],[-0.026,1.585],[0.463,1.602],[0.399,1.719]],"fin":[[0.76,-1.356],[0.762,-1.414],[0.748,-1.423],[0.732,-1.432],[0.803,-1.396],[0.814,-1.393],[0.825,-1.389],[0.673,-1.439],[0.808,-1.367],[0.703,-1.329],[0.741,-1.311],[0.273,-1.251],[0.664,-1.134],[-0.219,-1.24],[0.272,-1.293],[-0.259,-1.679],[-0.083,-1.674],[-0.307,-1.783],[-0.153,-1.759],[-0.272,-1.822],[-0.161,-1.798],[-0.251,-1.785],[-0.147,-1.754],[-0.012,-0.178],[0.323,-0.144],[-0.018,0.58],[0.302,0.56],[0.013,1.355],[0.505,1.316],[0.012,1.487],[0.476,1.425],[0.051,1.458],[0.509,1.48]]}},"driver":{"label":"드라이버","tempo":3.0,"headTopDy":6.4,"headImpDy":34.8,"headImpDx":-5,"hipImpDx":7.1,"spineDelta":-4.3,"poses":{"addr":[[0.888,-0.953],[0.907,-1.026],[0.902,-1.033],[0.897,-1.04],[0.899,-1.034],[0.889,-1.045],[0.878,-1.057],[0.808,-1.085],[0.787,-1.095],[0.825,-0.921],[0.812,-0.929],[0.542,-0.832],[0.52,-0.865],[0.62,-0.336],[0.634,-0.293],[0.791,0.056],[0.826,0.084],[0.853,0.19],[0.867,0.223],[0.85,0.207],[0.885,0.193],[0.815,0.122],[0.862,0.144],[0.046,0.004],[-0.045,0],[0.189,0.737],[0.179,0.814],[0.092,1.405],[0.016,1.631],[0.01,1.521],[-0.112,1.769],[0.41,1.558],[0.347,1.796]],"top":[[0.899,-0.899],[0.932,-0.92],[0.94,-0.914],[0.952,-0.908],[0.888,-0.953],[0.873,-0.965],[0.854,-0.983],[0.912,-0.905],[0.791,-0.987],[0.876,-0.83],[0.821,-0.874],[0.786,-0.661],[0.401,-0.884],[0.351,-0.839],[0.031,-0.949],[0.061,-1.26],[0.02,-1.326],[-0.036,-1.371],[-0.025,-1.464],[0.004,-1.397],[-0.021,-1.499],[0.027,-1.357],[-0.009,-1.452],[0.234,0.177],[-0.024,0.126],[0.409,0.903],[0.105,0.953],[0.136,1.546],[0.024,1.788],[0.044,1.645],[-0.064,1.885],[0.436,1.807],[0.362,1.969]],"imp":[[0.837,-0.602],[0.855,-0.661],[0.85,-0.67],[0.844,-0.68],[0.856,-0.657],[0.852,-0.662],[0.846,-0.667],[0.771,-0.732],[0.769,-0.714],[0.778,-0.591],[0.778,-0.59],[0.515,-0.583],[0.449,-0.559],[0.583,-0.111],[0.506,-0.033],[0.812,0.244],[0.805,0.323],[0.874,0.343],[0.851,0.437],[0.878,0.351],[0.875,0.417],[0.851,0.318],[0.854,0.375],[0.14,0.189],[0.017,0.229],[0.449,0.803],[0.284,0.957],[0.703,1.488],[0.116,1.737],[0.65,1.628],[-0.007,1.838],[1.107,1.637],[0.45,1.92]],"fin":[[0.738,-0.952],[0.758,-0.99],[0.748,-0.995],[0.739,-1],[0.79,-0.975],[0.803,-0.969],[0.816,-0.964],[0.714,-0.979],[0.806,-0.923],[0.692,-0.923],[0.728,-0.904],[0.305,-0.826],[0.72,-0.664],[-0.147,-0.993],[0.423,-0.856],[-0.099,-1.404],[0.207,-1.243],[-0.115,-1.462],[0.214,-1.309],[-0.047,-1.447],[0.195,-1.332],[-0.038,-1.429],[0.176,-1.309],[0.047,0.201],[0.366,0.235],[0.051,0.961],[0.362,0.898],[0.111,1.694],[0.595,1.598],[0.19,1.779],[0.631,1.677],[0.111,1.833],[0.54,1.833]]}}}/*REFS_END*/;
+
+/* ---------- judgement thresholds: |user - ref| ---------- */
+const TH = {
+  tempo:     {warn:0.4, bad:0.8},
+  headTopUp: {warn:10, bad:20},   // % of torso length
+  headImp:   {warn:10, bad:20},
+  hipImp:    {warn:12, bad:22},
+  spine:     {warn:5,  bad:10},   // degrees
+};
+
+/* ---------- developer settings: overrides saved on this device, defaults above stay untouched ---------- */
+const clone = o => JSON.parse(JSON.stringify(o));
+const TH_DEF = clone(TH), REFS_DEF = clone(REFS), TEMPO_DEF = 3;
+const PHK = ['addr', 'top', 'imp', 'fin'], REF_NUM = ['headTopDy', 'headImpDy', 'headImpDx', 'hipImpDx', 'spineDelta'];
+const okNum = v => typeof v === 'number' && isFinite(v);
+const okRef = r => !!r && REF_NUM.every(k => okNum(r[k])) && !!r.poses && PHK.every(k => Array.isArray(r.poses[k]) && r.poses[k].length === 33 && r.poses[k].every(p => Array.isArray(p) && okNum(p[0]) && okNum(p[1])));
+/* returns only known, valid values, so a broken or foreign file cannot break the app */
+function cleanDev(d) {
+  d = d && typeof d === 'object' ? d : {};
+  const o = { on: d.on === true, th: {}, tempo: TEMPO_DEF, refs: {}, side: [480, 720, 1080].includes(d.side) ? d.side : 720, del: d.del === 'CPU' ? 'CPU' : 'auto', num: d.num === true };
+  for (const k in TH_DEF) { const v = d.th && d.th[k]; o.th[k] = v && okNum(v.warn) && okNum(v.bad) && v.warn > 0 && v.bad > v.warn ? { warn: v.warn, bad: v.bad } : clone(TH_DEF[k]); }
+  if (okNum(d.tempo) && d.tempo >= 1 && d.tempo <= 6) o.tempo = d.tempo;
+  for (const k in REFS_DEF) { const v = d.refs && d.refs[k]; if (okRef(v)) { o.refs[k] = { date: String(v.date || '').slice(0, 10), poses: v.poses }; for (const n of REF_NUM) o.refs[k][n] = v[n]; } }
+  return o;
+}
+let DEV;
+try { DEV = cleanDev(JSON.parse(localStorage.getItem(DEV_KEY) || '{}')); } catch (e) { DEV = cleanDev({}); }
+function applyDev() {
+  for (const k in TH) Object.assign(TH[k], DEV.th[k]);
+  for (const k in REFS) REFS[k] = Object.assign(clone(REFS_DEF[k]), DEV.refs[k] || {}, { label: REFS_DEF[k].label, tempo: DEV.tempo });
+}
+applyDev();
+const tempoSrc = R => R && R.mine ? '내 베스트' : DEV.tempo === TEMPO_DEF ? '투어 프로 평균' : '직접 정한 값';
+const thChanged = () => JSON.stringify(DEV.th) !== JSON.stringify(TH_DEF) || DEV.tempo !== TEMPO_DEF;
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+$('#verLabel').textContent = 'v' + VERSION;
+
+/* ================= pose engine ================= */
+let landmarkerP = null;
+const ENG = { state: '준비 중', dev: '-', model: '-', ms: 0 };
+function getLandmarker() {
+  if (landmarkerP) return landmarkerP;
+  landmarkerP = (async () => {
+    const { FilesetResolver, PoseLandmarker } = await import(CDN + '/vision_bundle.mjs');
+    const fs = await FilesetResolver.forVisionTasks(CDN + '/wasm');
+    const opts = (u, d) => ({ baseOptions: { modelAssetPath: u, delegate: d }, runningMode: 'VIDEO', numPoses: 1,
+                         minPoseDetectionConfidence: 0.4, minPosePresenceConfidence: 0.4, minTrackingConfidence: 0.4 });
+    let last;
+    for (const u of [MODEL_URL, MODEL_URL_ALT]) for (const d of DEV.del === 'CPU' ? ['CPU'] : ['GPU', 'CPU']) {
+      try { const lm = await PoseLandmarker.createFromOptions(fs, opts(u, d)); ENG.dev = d; ENG.model = u === MODEL_URL ? '기본 주소' : '예비 주소'; return lm; } catch (e) { console.warn('engine', u, d, e); last = e; }
+    }
+    throw last;
+  })();
+  landmarkerP.then(() => { ENG.state = '준비 완료'; const c = $('#engineChip'); c.textContent = '분석 엔진 준비 완료'; c.className = 'chip ok'; })
+    .catch(e => { console.error(e); landmarkerP = null; ENG.state = '준비 실패'; const c = $('#engineChip'); c.textContent = '엔진 준비 실패 · 인터넷 연결 후 다시'; c.className = 'chip err'; });
+  return landmarkerP;
+}
+getLandmarker();
+
+/* ================= reference selector ================= */
+let refKey = 'iron';
+try { refKey = localStorage.getItem('jgm-ref') || 'iron'; } catch (e) {}
+function setRef(k) { refKey = k; if (window.__GM) syncUser(); $$('#refSeg button').forEach(b => b.classList.toggle('on', b.dataset.ref === k)); try { localStorage.setItem('jgm-ref', k); } catch (e) {} }
+$$('#refSeg button').forEach(b => b.onclick = () => setRef(b.dataset.ref));
+setRef(refKey);
+
+const TABS = ['home', 'trend', 'fit', 'settings'];
+let cur = 'home', stacked = false;
+function show(id) {
+  $$('.screen').forEach(s => s.classList.toggle('on', s.id === id)); document.body.classList.toggle('tabs-on', TABS.includes(id));
+  $$('#nav button').forEach(b => { b.classList.toggle('on', b.dataset.go === id); if (b.dataset.go === id) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  cur = id; window.scrollTo(0, 0);
+  // one extra history entry while away from the start screen, so the back button steps back inside the app
+  if (id !== 'home' && !stacked) { stacked = true; history.pushState({ gm: 1 }, ''); } else if (id === 'home' && stacked) { stacked = false; history.back(); }
+}
+window.addEventListener('popstate', () => {
+  if (cur === 'home') return; stacked = false;
+  const by = { live: '#liveStop', liveSum: '#sumHome', livePre: '#preBack', result: '#homeBtn', analyze: '#cancelBtn', dev: '#devBack' }[cur];
+  if (by) $(by).click(); else show('home');
+});
+document.body.classList.add('tabs-on'); $('#nav button').classList.add('on');
+$('#nav [data-go=home]').onclick = () => show('home');
+$('#setOpen').onclick = () => show('settings');
+
+/* ================= video analysis ================= */
+const vid = $('#vid');
+const work = document.createElement('canvas');
+const wctx = work.getContext('2d', { willReadFrequently: false });
+let cancelled = false;
+let S = null;   // current session
+
+$('#pickFile').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) startAnalysis(f, '불러오기'); };
+$('#shootFile').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) startAnalysis(f, '바로 찍기'); };
+$('#cancelBtn').onclick = () => { cancelled = true; vid.pause(); show('home'); };
+$('#homeBtn').onclick = () => { if (S && S.live && SW.length) return showSum(); show('home'); renderHistory(); };
+
+function once(el, ev) { return new Promise(r => el.addEventListener(ev, r, { once: true })); }
+
+async function startAnalysis(file, source) {
+  cancelled = false;
+  show('analyze');
+  $('#anaBar').style.width = '0%';
+  $('#anaMsg').textContent = '분석 엔진 준비 중…';
+  let lm;
+  try { lm = await getLandmarker(); }
+  catch (e) { alert('분석 엔진을 불러오지 못했습니다. 처음 한 번은 인터넷 연결이 필요합니다.'); show('home'); return; }
+  if (S && S.url) URL.revokeObjectURL(S.url);
+  const url = URL.createObjectURL(file);
+  vid.src = url;
+  vid.muted = true; vid.playsInline = true;
+  await once(vid, 'loadedmetadata');
+  if (vid.readyState < 2) await once(vid, 'loadeddata');
+  const W = vid.videoWidth, H = vid.videoHeight;
+  const sc = Math.min(1, DEV.side / Math.max(W, H));
+  work.width = Math.round(W * sc); work.height = Math.round(H * sc);
+  const ac = $('#anaCanvas'); ac.width = work.width; ac.height = work.height;
+  $('#anaMsg').textContent = '자세를 읽는 중… (영상 ' + vid.duration.toFixed(1) + '초)';
+  const tA = performance.now();
+  let frames;
+  try { frames = await runFrames(lm, ac); }
+  catch (e) { console.error(e); vid.pause(); landmarkerP = null; show('home'); alert('분석 중 문제가 생겼습니다. 다시 한 번 불러와 주세요.'); getLandmarker().catch(() => {}); return; }
+  if (cancelled) return;
+  S = { anaMs: performance.now() - tA, vw: W, vh: H, url, file, source, W: work.width, H: work.height, frames, refKey, view: USER.view, hand: USER.hand, shot: null, duration: vid.duration, date: new Date().toISOString() };
+  window.__GM.session = S;
+  try { analyseSession(S); }
+  catch (e) { console.error(e); alert('스윙 장면을 찾지 못했습니다: ' + e.message + '\n촬영 조건을 확인해 주세요.'); show('home'); return; }
+  show('result');
+  await renderResult();
+}
+
+let TS = 0;                 // engine clock: never goes back, shared by all analyses
+function runFrames(lm, ac) {
+  const actx = ac.getContext('2d');
+  const frames = [];
+  const base = TS + 1000; let lastTs = -1, ema = 0;
+  const bar = $('#anaBar');
+  const detect = (mt, synthetic) => {
+    const c0 = performance.now();
+    wctx.drawImage(vid, 0, 0, work.width, work.height);
+    let ts = synthetic ? lastTs + 33 : Math.max(lastTs + 1, Math.round(mt * 1000)); lastTs = ts; TS = Math.max(TS + 1, base + ts);
+    const r = lm.detectForVideo(work, TS);
+    const ms = performance.now() - c0; ema = ema ? ema * 0.8 + ms * 0.2 : ms; ENG.ms = ema;
+    const l = r.landmarks && r.landmarks[0];
+    frames.push({ t: mt, p: l ? l.map(q => [q.x, q.y, q.visibility ?? 1]) : null });
+    actx.drawImage(work, 0, 0);
+    if (l) drawSkel(actx, l.map(q => [q.x * work.width, q.y * work.height]), '#ffcf33', 4);
+    return ms;
+  };
+  let over = false;           // stops a leftover playback callback from running into the next video
+  const seekTo = async t => { vid.currentTime = t; await once(vid, 'seeked'); };
+  return (async () => {
+    // 1) warm-up on the first frame (first inference is slow)
+    vid.pause(); await seekTo(0);
+    detect(0, true); frames.length = 0; ema = 0; detect(0, true);
+    // 2) playback pass: fast, may skip frames on slow phones
+    if ('requestVideoFrameCallback' in HTMLVideoElement.prototype) {
+      await new Promise((resolve, reject) => {
+        const cb = (now, meta) => {
+          if (over) return;
+          if (cancelled) return resolve();
+          try { detect(meta.mediaTime); } catch (e) { return reject(e); }
+          const want = Math.max(0.1, Math.min(RATE, (1000 / 30) / ema * 0.7));
+          if (Math.abs(vid.playbackRate - want) > 0.03) vid.playbackRate = want;
+          bar.style.width = Math.min(100, meta.mediaTime / vid.duration * 80).toFixed(0) + '%';
+          if (!vid.ended) vid.requestVideoFrameCallback(cb);
+        };
+        vid.requestVideoFrameCallback(cb);
+        vid.onended = () => setTimeout(resolve, 60);
+        vid.playbackRate = Math.max(0.1, Math.min(RATE, (1000 / 30) / ema * 0.7));
+        vid.play().catch(() => resolve());
+      }).finally(() => { over = true; });
+      vid.pause();
+    }
+    // 3) fill skipped parts by seeking (every 1/30 s)
+    const dt = 1 / 30;
+    frames.sort((x, y) => x.t - y.t);
+    const gaps = [];
+    const pts = [0, ...frames.map(f => f.t), vid.duration];
+    for (let i = 1; i < pts.length; i++) if (pts[i] - pts[i - 1] > dt * 1.6) for (let t = pts[i - 1] + dt; t < pts[i] - dt * 0.5; t += dt) gaps.push(t);
+    for (let i = 0; i < gaps.length && !cancelled; i++) {
+      await seekTo(gaps[i]); detect(gaps[i], true);
+      bar.style.width = (80 + 20 * (i + 1) / gaps.length).toFixed(0) + '%';
+      if (i % 10 === 0) $('#anaMsg').textContent = `빠진 장면 보충 중… ${i + 1}/${gaps.length}`;
+    }
+    frames.sort((x, y) => x.t - y.t);
+    bar.style.width = '100%';
+    return frames;
+  })();
+}
+
+/* ================= geometry helpers ================= */
+const EDGES = [[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28],[27,31],[28,32],[0,11],[0,12]];
+function drawSkel(ctx, P, color, w, dash) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.lineCap = 'round';
+  if (dash) ctx.setLineDash(dash);
+  ctx.beginPath();
+  for (const [a, b] of EDGES) { if (!P[a] || !P[b]) continue; ctx.moveTo(P[a][0], P[a][1]); ctx.lineTo(P[b][0], P[b][1]); }
+  ctx.stroke();
+  ctx.setLineDash([]); ctx.fillStyle = color;
+  for (const j of [0, 11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 27, 28]) if (P[j]) { ctx.beginPath(); ctx.arc(P[j][0], P[j][1], w * 1.1, 0, 7); ctx.fill(); }
+  ctx.restore();
+}
+function median5(a) { return a.map((_, i) => { const w = a.slice(Math.max(0, i - 2), i + 3).slice().sort((x, y) => x - y); return w[w.length >> 1]; }); }
+function smooth(a, k = 2) { return a.map((_, i) => { let s = 0, n = 0; for (let j = i - k; j <= i + k; j++) { const v = a[Math.min(a.length - 1, Math.max(0, j))]; s += v; n++; } return s / n; }); }
+const mid = (P, a, b) => [(P[a][0] + P[b][0]) / 2, (P[a][1] + P[b][1]) / 2];
+
+/* convert valid frames to pixel arrays */
+function prep(S) {
+  const F = S.frames.filter(f => f.p).map(f => ({ t: f.t, P: f.p.map(q => [q[0] * S.W, q[1] * S.H]), v: f.p.map(q => q[2]) }));
+  if (F.length < 15) throw new Error('사람을 인식한 장면이 너무 적습니다 (' + F.length + '/' + S.frames.length + ')');
+  return F;
+}
+
+/* ================= phase detection ================= */
+function detectPhases(F) {
+  const n = F.length, t = F.map(f => f.t);
+  const wx = smooth(median5(F.map(f => (f.P[15][0] + f.P[16][0]) / 2)));
+  const wy = smooth(median5(F.map(f => (f.P[15][1] + f.P[16][1]) / 2)));
+  const sp = new Array(n).fill(0);
+  for (let i = 1; i < n - 1; i++) sp[i] = Math.hypot(wx[i + 1] - wx[i - 1], wy[i + 1] - wy[i - 1]) / Math.max(1e-3, t[i + 1] - t[i - 1]);
+  const argmax = (a, lo, hi) => { let b = lo; for (let i = lo; i <= hi; i++) if (a[i] > a[b]) b = i; return b; };
+  const argmin = (a, lo, hi) => { let b = lo; for (let i = lo; i <= hi; i++) if (a[i] < a[b]) b = i; return b; };
+  const e = Math.min(4, Math.floor(n / 10));
+  const pk = argmax(sp, e, n - 1 - e);
+  const lo = Math.max(0, pk - 8), hi = Math.min(n - 1, pk + 8);
+  const imp0 = argmax(wy, lo, hi);
+  let i = imp0, mi = imp0;
+  while (i > 0) {
+    i--;
+    if (wy[i] < wy[mi]) mi = i;
+    const rise = wy[imp0] - wy[mi];
+    if (mi !== i && rise > 0 && wy[i] > wy[mi] + 0.85 * rise) break;
+  }
+  const top = mi, s85 = i;
+  if (top <= s85 || top >= imp0) throw new Error('백스윙 탑을 찾지 못했습니다');
+  let imp = argmax(wy, top, hi);
+  const raw = F.map(f => (f.P[15][1] + f.P[16][1]) / 2), rise = wy[imp] - wy[top];
+  imp = argmax(raw, Math.max(top + 1, imp - 6), Math.min(n - 2, imp + 1));
+  const w0 = Math.max(0, s85 - (top - s85));
+  let low = -Infinity; for (let j = w0; j < top; j++) low = Math.max(low, wy[j]);
+  let tk = w0; for (let j = w0; j < top; j++) if (wy[j] >= low - 0.04 * rise) tk = j;
+  const win = Math.min(n - 1, Math.round(imp + 1.6 * (imp - tk)));
+  const fin = argmin(wy, imp, win);
+  return { addr: tk, top, imp, fin, wy, sp };
+}
+
+/* ================= metrics ================= */
+function avgPt(F, i, fn) { let x = 0, y = 0, c = 0; for (let j = Math.max(0, i - 1); j <= Math.min(F.length - 1, i + 1); j++) { const p = fn(F[j].P); x += p[0]; y += p[1]; c++; } return [x / c, y / c]; }
+function computeMetrics(F, K) {
+  const hip = P => mid(P, 23, 24), sh = P => mid(P, 11, 12), head = P => P[0], wr = P => mid(P, 15, 16);
+  const a = K.addr;
+  const hA = avgPt(F, a, hip), sA = avgPt(F, a, sh), headA = avgPt(F, a, head), wA = avgPt(F, a, wr);
+  const L = Math.hypot(sA[0] - hA[0], sA[1] - hA[1]);
+  const f = (wA[0] - hA[0]) >= 0 ? 1 : -1;          // golfer faces +x (ball on the right) when f = 1
+  const spine = i => { const h = avgPt(F, i, hip), s = avgPt(F, i, sh); return Math.atan2(f * (s[0] - h[0]), h[1] - s[1]) * 180 / Math.PI; };
+  const dHead = i => { const p = avgPt(F, i, head); return { dy: (p[1] - headA[1]) / L * 100, dx: f * (p[0] - headA[0]) / L * 100 }; };
+  const dHip = i => { const p = avgPt(F, i, hip); return { dx: f * (p[0] - hA[0]) / L * 100, dy: (p[1] - hA[1]) / L * 100 }; };
+  const t = k => F[K[k]].t;
+  const bs = t('top') - t('addr'), ds = t('imp') - t('top');
+  const pose = i => F[i].P.map(p => [+(f * (p[0] - hA[0]) / L).toFixed(3), +((p[1] - hA[1]) / L).toFixed(3)]);
+  // framing check
+  const edge = [];
+  for (const k of ['addr', 'top', 'imp']) {
+    const P = F[K[k]].P, v = F[K[k]].v;
+    for (const j of [0, 11, 12, 23, 24, 25, 26, 27, 28]) {
+      const x = P[j][0] / S_W, y = P[j][1] / S_H;
+      if (x < 0.02 || x > 0.98 || y < 0.01 || y > 0.99 || v[j] < 0.3) { edge.push(k); break; }
+    }
+  }
+  return {
+    L, facing: f, bs, ds, tempo: bs / ds,
+    headTopDy: dHead(K.top).dy, headImpDy: dHead(K.imp).dy, headImpDx: dHead(K.imp).dx,
+    hipImpDx: dHip(K.imp).dx, spineAddr: spine(a), spineImp: spine(K.imp),
+    spineDelta: spine(K.imp) - spine(a),
+    poses: { addr: pose(a), top: pose(K.top), imp: pose(K.imp), fin: pose(K.fin) },
+    hipA: hA, headA, edge,
+  };
+}
+let S_W = 1, S_H = 1;
+
+function fallbackPhases(F) {
+  const n = F.length, e = Math.min(4, Math.floor(n / 10));
+  const wy = smooth(median5(F.map(f => (f.P[15][1] + f.P[16][1]) / 2)));
+  const am = (lo, hi, sgn) => { let b = lo; for (let i = lo; i <= hi; i++) if (sgn * wy[i] > sgn * wy[b]) b = i; return b; };
+  let top = am(e + 1, n - 3 - e, -1);
+  let addr = top > e ? am(e, top - 1, 1) : 0;
+  let imp = am(top + 1, n - 2 - e, 1);
+  let fin = imp < n - 1 ? am(imp + 1, n - 1 - e, -1) : n - 1;
+  if (!(addr < top && top < imp && imp < fin)) { addr = Math.round(n * .2); top = Math.round(n * .45); imp = Math.round(n * .6); fin = Math.round(n * .8); }
+  return { addr, top, imp, fin, wy, manual: true };
+}
+
+function analyseSession(S) {
+  S_W = S.W; S_H = S.H;
+  S.F = prep(S);
+  try { S.K = detectPhases(S.F); }
+  catch (e) { console.warn('auto phase failed', e); S.K = fallbackPhases(S.F); }
+  S.M = measure(S);
+  S.J = judgeS(S, S.M);
+}
+function recompute() { S_W = S.W; S_H = S.H; S.M = measure(S); if (S.live) liveJudge(S); else S.J = judgeS(S, S.M); }
+
+/* ================= judgement ================= */
+function grade(diff, th) { const d = Math.abs(diff); return d <= th.warn ? 2 : d <= th.bad ? 1 : 0; }
+const pct = v => { const r = Math.round(v); return (r > 0 ? '+' : '') + r + '%'; };
+function judge(M, R) {
+  const items = [];
+  const tempoOK = M.tempo > 1.2 && M.tempo < 6;
+  // 1 tempo
+  if (R.tempo && tempoOK) {
+    const d = M.tempo - R.tempo, g = grade(d, TH.tempo);
+    items.push({ key: 'tempo', name: '템포 (백스윙 : 다운스윙)', g,
+      val: `내 스윙 ${M.tempo.toFixed(1)} : 1 · 기준 ${R.tempo.toFixed(1)} : 1 (${tempoSrc(R)})`,
+      msg: g === 2 ? '기준과 비슷한 리듬입니다.' : d < 0 ? '백스윙이 기준보다 급합니다. 탑까지 천천히 올라가야 전환이 편해집니다.' : '백스윙에 비해 다운스윙이 늦습니다. 탑에서 멈칫하거나 전환이 늘어지는지 확인하세요.',
+      drill: g === 2 ? '' : d < 0 ? '연습: "하나-둘-셋"에 백스윙, "넷"에 다운스윙.' : '연습: 탑에서 멈추지 말고 하체부터 이어서 내려오기.' });
+  } else {
+    items.push({ key: 'tempo', name: '템포 (백스윙 : 다운스윙)', g: -1,
+      val: tempoOK ? `내 스윙 ${M.tempo.toFixed(1)} : 1 · 기준 영상은 속도가 바뀌어 비교 제외` : `측정값 ${M.tempo.toFixed(1)} : 1`,
+      msg: tempoOK ? '참고용으로만 보세요.' : '영상 속도가 중간에 바뀐 것 같아 템포 판정을 뺐습니다.', drill: '' });
+  }
+  // 2 head at top
+  {
+    const d = M.headTopDy - R.headTopDy, g = grade(d, TH.headTopUp);
+    items.push({ key: 'headTop', name: '백스윙 탑 머리 높이', g,
+      val: `어드레스 대비 ${M.headTopDy < 0 ? '올라감' : '내려감'} ${Math.abs(M.headTopDy).toFixed(0)}% · 기준 ${R.headTopDy < 0 ? '올라감' : '내려감'} ${Math.abs(R.headTopDy).toFixed(0)}% (몸통 길이 기준)`,
+      msg: g === 2 ? '백스윙 동안 머리 높이를 잘 유지합니다.' : d < 0 ? '백스윙 때 머리가 올라갑니다. 상체가 일어서면서 숙인 자세가 풀리는 신호입니다.' : '백스윙 때 머리가 가라앉습니다. 무릎이 과하게 굽거나 상체가 숙여지는지 보세요.',
+      drill: g === 2 ? '' : d < 0 ? '연습: 머리 위치에 막대·벽을 두고 닿은 채로 백스윙.' : '연습: 오른 무릎 각도를 어드레스 그대로 두고 회전.' });
+  }
+  // 3 head at impact
+  {
+    const d = M.headImpDy - R.headImpDy, g = grade(d, TH.headImp);
+    items.push({ key: 'headImp', name: '임팩트 머리 높이', g,
+      val: `어드레스 대비 ${M.headImpDy < 0 ? '올라감' : '내려감'} ${Math.abs(M.headImpDy).toFixed(0)}% · 기준 ${R.headImpDy < 0 ? '올라감' : '내려감'} ${Math.abs(R.headImpDy).toFixed(0)}%`,
+      msg: g === 2 ? '임팩트 때 머리 높이가 기준과 비슷합니다.' : d < 0 ? '임팩트 때 머리가 기준보다 높습니다. 몸이 일어서며 치면 얇게 맞거나 방향이 흔들리기 쉽습니다.' : '임팩트 때 머리가 많이 내려갑니다. 뒤땅이 잦다면 이 부분을 보세요.',
+      drill: g === 2 ? '' : d < 0 ? '연습: 공 뒤 바닥을 끝까지 보며 하프 스윙.' : '연습: 다운스윙 때 왼다리로 지면을 밀어 올리는 느낌.' });
+  }
+  // 4 hip toward ball (early extension)
+  {
+    const d = M.hipImpDx - R.hipImpDx, g = grade(d, TH.hipImp);
+    items.push({ key: 'hip', name: '골반 위치 (얼리 익스텐션)', g,
+      val: `임팩트 때 공 쪽으로 ${pct(M.hipImpDx)} · 기준 ${pct(R.hipImpDx)}`,
+      msg: g === 2 ? '골반이 공 쪽으로 밀려 나오지 않고 자리를 지킵니다.' : d > 0 ? '임팩트 때 골반이 공 쪽으로 밀려 나옵니다(얼리 익스텐션). 팔이 지나갈 공간이 줄어듭니다.' : '골반이 기준보다 뒤로 많이 빠집니다. 체중이 발뒤꿈치로 쏠리는지 확인하세요.',
+      drill: g === 2 ? '' : d > 0 ? '연습: 엉덩이를 의자·벽에 댄 채 임팩트까지 떨어지지 않게.' : '연습: 어드레스 때 체중을 발 가운데에 두고 시작.' });
+  }
+  // 5 spine angle change (reference only)
+  {
+    const d = M.spineDelta - R.spineDelta, g = grade(d, TH.spine);
+    items.push({ key: 'spine', name: '상체 기울기 유지 (참고)', g,
+      val: `어드레스→임팩트 ${M.spineDelta >= 0 ? '+' : ''}${M.spineDelta.toFixed(1)}° · 기준 ${R.spineDelta >= 0 ? '+' : ''}${R.spineDelta.toFixed(1)}°`,
+      msg: g === 2 ? '숙인 각도를 임팩트까지 유지합니다.' : d < 0 ? '임팩트 때 상체가 세워집니다.' : '임팩트 때 상체가 더 숙여집니다.',
+      drill: '' , note: '측면 영상의 각도는 촬영 위치에 따라 달라 참고용입니다.' });
+  }
+  const scored = items.filter(x => x.g >= 0);
+  const score = Math.round(scored.reduce((s, x) => s + x.g, 0) / (scored.length * 2) * 100);
+  return { items, score };
+}
+
+/* ================= result rendering ================= */
+let curPhase = 'addr';
+const PH_NAME = { addr: '어드레스', top: '백스윙 탑', imp: '임팩트', fin: '피니시' };
+
+async function grabFrame(t, sc = 1) {
+  if (S.live) { const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = Math.round(S.W * sc); c.height = Math.round(S.H * sc); x.fillStyle = '#0a5a3d'; x.fillRect(0, 0, c.width, c.height);
+    const k = PHK.find(k => S.F[S.K[k]].t === t), im = S.shots && S.shots[k]; if (im) x.drawImage(im, 0, 0, c.width, c.height); return c; }
+  vid.pause();
+  if (Math.abs(vid.currentTime - t) > 0.0005) { vid.currentTime = t; await once(vid, 'seeked'); }
+  const c = document.createElement('canvas'); c.width = Math.round(S.W * sc); c.height = Math.round(S.H * sc);
+  c.getContext('2d').drawImage(vid, 0, 0, c.width, c.height);
+  return c;
+}
+
+async function renderResult() {
+  $('.nudge').classList.toggle('live', !!S.live); $('#prevF').disabled = $('#nextF').disabled = !!S.live; $('#nudgeTip').textContent = S.live ? '실시간 코칭 기록은 장면을 옮길 수 없습니다. 자세히 보려면 슬로모 영상으로 분석하세요.' : '장면이 어긋나면 ◀ ▶ 로 맞추면 판정이 다시 계산됩니다.';
+
+  const J = S.J, M = S.M, R = refOf(S);
+  $('#resMeta').textContent = `${S.view === 'front' ? '정면 · ' : ''}${R.label} · 비교: ${R.mine ? '내 베스트' : S.view === 'front' && !R.poses ? '없음 (측정만)' : '참고 스윙'} · ${S.source} · 분석 ${S.F.length}프레임 / ${S.duration.toFixed(1)}초` + (DEV.refs[S.refKey] && !R.mine && S.view !== 'front' ? ' · 직접 등록한 기준' : '') + (thChanged() ? ' · 판정 기준 변경됨' : '');
+  $('#scoreNum').textContent = shown(J.score); $('.board').classList.toggle('hidden', J.score === null);
+  const worst = J.items.filter(x => x.g >= 0 && x.key !== 'spine').sort((a, b) => a.g - b.g)[0];
+  $('#headline').textContent = worst && worst.g < 2 ? worst.name.replace(/ \(.*\)$/, '') + '부터 고치세요' : '기준과 비슷한 스윙입니다';
+  $('#headsub').textContent = worst && worst.g < 2 ? worst.msg : '아래 장면별로 기준 자세와 겹쳐 보세요.';
+  if (J.score === null && !(worst && worst.g < 2)) { $('#headline').textContent = '정면 측정 결과입니다'; $('#headsub').textContent = '잘 맞은 스윙을 「내 베스트」로 등록하면 다음부터 비교합니다.'; }
+  drawShot();
+  // warnings
+  const w = [];
+  if (M.edge.length) w.push('몸 일부가 화면 밖으로 나가거나 가려진 장면이 있습니다(' + [...new Set(M.edge)].map(k => PH_NAME[k]).join(', ') + '). 판정이 부정확할 수 있습니다.');
+  { const seen = viewOf(S.F[S.K.addr].P); if (seen !== S.view) w.push({ front: '정면', side: '측면', back: '등 쪽' }[seen] + '에서 찍은 영상처럼 보입니다. 「연습」에서 고른 방향은 ' + (S.view === 'front' ? '정면' : '측면') + '입니다. 방향이 다르면 판정이 맞지 않습니다.'); }
+  if (S.live && S.fps < 20) w.push('카메라 처리가 느려(초당 ' + S.fps.toFixed(0) + '장) 임팩트 판정이 부정확할 수 있습니다.');
+  if (S.duration < 1.5) w.push('영상이 너무 짧습니다.');
+  if (S.K.manual) w.push('스윙 장면을 자동으로 정확히 찾지 못했습니다. 장면 탭마다 ◀ ▶ 로 어드레스·탑·임팩트·피니시를 맞춰 주세요.');
+  $('#warnBox').innerHTML = w.map(x => `<div class="warn">⚠️ ${x}</div>`).join('');
+  // tempo
+  const tot = M.bs + M.ds;
+  $('#tempoBar').innerHTML = `<div style="width:${M.bs / tot * 100}%;background:var(--turf);color:#fff">백스윙 ${M.bs.toFixed(2)}초</div><div style="width:${M.ds / tot * 100}%;background:var(--me)">다운 ${M.ds.toFixed(2)}초</div>`;
+  $('#tempoTxt').textContent = `비율 ${M.tempo.toFixed(1)} : 1` + (R.tempo ? ` · 기준 ${R.tempo.toFixed(1)} : 1 (${tempoSrc(R)})` : '') + ' · 슬로모 영상은 시간이 늘어나 보여도 비율은 같습니다. 속도가 중간에 바뀌는 편집 영상은 비율이 틀어집니다.';
+  // items
+  const col = g => g === 2 ? 'var(--good)' : g === 1 ? 'var(--warn)' : g === 0 ? 'var(--bad)' : 'var(--muted)';
+  const word = g => g === 2 ? '좋음' : g === 1 ? '조금 다름' : g === 0 ? '많이 다름' : '측정만';
+  $('#items').innerHTML = J.items.map(x => `<details class="jr"${worst && worst.g < 2 && x.key === worst.key ? ' open' : ''}><summary><span class="dot" style="background:${col(x.g)}"></span>${x.name.replace(/ \(.*\)$/, '')}<em style="color:${col(x.g)}">${word(x.g)}</em></summary><div class="in"><div class="m" style="margin:0">${x.msg}</div>${x.drill ? `<div class="d">${x.drill}</div>` : ''}<div class="v" style="margin-top:8px">${x.val}</div>${x.note ? `<div class="v">${x.note}</div>` : ''}</div></details>`).join('');
+  drawGraph();
+  await drawPhase(curPhase);
+}
+
+async function drawPhase(k) {
+  curPhase = k;
+  $$('#phaseTabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+  const i = S.K[k], fr = S.F[i];
+  const DS = S.live ? 2 : Math.max(1, Math.min(2, (vid.videoWidth || S.W) / S.W));   // sharper picture than the analysis size
+  const img = await grabFrame(fr.t, DS);
+  const c = $('#viewCanvas'); c.width = img.width; c.height = img.height;
+  const ctx = c.getContext('2d');
+  ctx.drawImage(img, 0, 0);
+  ctx.scale(DS, DS);
+  const lw = Math.max(3, S.W / 160);
+  // address head line
+  ctx.save(); ctx.strokeStyle = '#ff5fd2'; ctx.lineWidth = lw * 0.8; ctx.setLineDash([lw * 3, lw * 2]);
+  ctx.beginPath(); ctx.moveTo(S.M.headA[0] - S.M.L * 1.3, S.M.headA[1]); ctx.lineTo(S.M.headA[0] + S.M.L * 1.3, S.M.headA[1]); ctx.stroke(); ctx.restore();
+  // reference ghost
+  const R = refOf(S);
+  if ($('#ghostChk').checked && R.poses && R.poses[k]) {
+    const G = R.poses[k].map(p => [S.M.hipA[0] + S.M.facing * p[0] * S.M.L, S.M.hipA[1] + p[1] * S.M.L]);
+    drawSkel(ctx, G, 'rgba(255,255,255,.85)', lw * 0.9, [lw * 2, lw * 1.5]);
+  }
+  drawSkel(ctx, fr.P, '#ffcf33', lw);
+  ctx.fillStyle = '#ff5fd2'; ctx.beginPath(); ctx.arc(fr.P[0][0], fr.P[0][1], lw * 1.8, 0, 7); ctx.fill();
+  if (DEV.on && DEV.num) {
+    const fs = Math.max(9, S.W / 42); ctx.font = `700 ${fs}px sans-serif`; ctx.lineWidth = fs / 4; ctx.strokeStyle = '#000';
+    for (const j of [0, 11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 27, 28]) {
+      const s = j + '·' + Math.round(fr.v[j] * 100), x = Math.min(S.W - ctx.measureText(s).width - 2, fr.P[j][0] + lw * 2), y = fr.P[j][1] + (j % 2 ? -fs * .5 : fs);
+      ctx.fillStyle = fr.v[j] < .5 ? '#ff6b6b' : '#fff'; ctx.strokeText(s, x, y); ctx.fillText(s, x, y);
+    }
+  }
+  $('#frameInfo').textContent = `${PH_NAME[k]} · ${fr.t.toFixed(2)}초`;
+}
+$$('#phaseTabs button').forEach(b => b.onclick = () => drawPhase(b.dataset.k));
+$('#ghostChk').onchange = () => drawPhase(curPhase);
+function nudge(d) {
+  const order = ['addr', 'top', 'imp', 'fin'], k = curPhase, idx = order.indexOf(k);
+  let v = S.K[k] + d;
+  const lo = idx > 0 ? S.K[order[idx - 1]] + 1 : 0, hi = idx < 3 ? S.K[order[idx + 1]] - 1 : S.F.length - 1;
+  v = Math.max(lo, Math.min(hi, v));
+  if (v === S.K[k]) return;
+  S.K[k] = v; recompute(); renderResult();
+}
+$('#prevF').onclick = () => nudge(-1);
+$('#nextF').onclick = () => nudge(1);
+
+function drawGraph() {
+  const c = $('#graph'), dpr = window.devicePixelRatio || 1;
+  const w = c.clientWidth || 320, h = 150; c.width = w * dpr; c.height = h * dpr;
+  const ctx = c.getContext('2d'); ctx.scale(dpr, dpr); ctx.clearRect(0, 0, w, h);
+  const F = S.F, t0 = F[Math.max(0, S.K.addr - 10)].t, t1 = F[Math.min(F.length - 1, S.K.fin + 10)].t;
+  const sel = F.filter(f => f.t >= t0 && f.t <= t1);
+  const hy = median5(sel.map(f => -(f.P[15][1] + f.P[16][1]) / 2)), hd = median5(sel.map(f => -f.P[0][1]));
+  const all = hy.concat(hd), mn = Math.min(...all), mx = Math.max(...all);
+  const X = t => 8 + (t - t0) / (t1 - t0) * (w - 16), Y = v => h - 10 - (v - mn) / (mx - mn || 1) * (h - 20);
+  ctx.strokeStyle = 'rgba(17,35,28,.35)'; ctx.setLineDash([3, 3]);
+  for (const k of ['addr', 'top', 'imp', 'fin']) { const x = X(F[S.K[k]].t); ctx.beginPath(); ctx.moveTo(x, 4); ctx.lineTo(x, h - 4); ctx.stroke(); }
+  ctx.setLineDash([]); ctx.lineWidth = 2;
+  [[hy, '#0c6a48'], [hd, '#c21d8f']].forEach(([arr, col]) => { ctx.strokeStyle = col; ctx.beginPath(); sel.forEach((f, i) => { const x = X(f.t), y = Y(arr[i]); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); });
+}
+
+/* ================= history ================= */
+function loadHist() { try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch (e) { return []; } }
+$('#saveBtn').onclick = async () => {
+  const screen = {};
+  $$('input[data-s]').forEach(i => { if (i.value.trim()) screen[i.dataset.s] = parseFloat(i.value); });
+  const fr = S.F[S.K.top];
+  const img = await grabFrame(fr.t);
+  const th = document.createElement('canvas'); const s = 160 / Math.max(S.W, S.H);
+  th.width = Math.round(S.W * s); th.height = Math.round(S.H * s); th.getContext('2d').drawImage(img, 0, 0, th.width, th.height);
+  const rec = { date: S.date, ref: S.refKey, view: S.view, ...(S.shot ? { shot: S.shot } : {}), score: S.J.score, tempo: +S.M.tempo.toFixed(2),
+    items: S.J.items.map(x => ({ k: x.key, g: x.g })), screen, thumb: th.toDataURL('image/jpeg', 0.6),
+    m: S.view === 'front' ? Object.fromEntries(FRONT_NUM.map(k => [k, +S.M[k].toFixed(1)])) : { headTopDy: +S.M.headTopDy.toFixed(1), headImpDy: +S.M.headImpDy.toFixed(1), hipImpDx: +S.M.hipImpDx.toFixed(1), spineDelta: +S.M.spineDelta.toFixed(1) } };
+  const h = loadHist(); h.unshift(rec); while (h.length > 40) h.pop();
+  try { localStorage.setItem(HIST_KEY, JSON.stringify(h)); $('#saveBtn').textContent = '저장됨 ✓'; setTimeout(() => $('#saveBtn').textContent = '기록 저장', 1500); }
+  catch (e) { alert('저장 공간이 부족해 기록을 저장하지 못했습니다.'); }
+};
+function renderHistory() {
+  const h = loadHist(), el = $('#histList');
+  if (!h.length) { el.textContent = '아직 저장한 기록이 없습니다.'; return; }
+  el.innerHTML = h.slice(0, 15).map(r => {
+    const d = new Date(r.date), sc = r.screen && r.screen.dist ? ` · ${r.screen.dist}m` : '';
+    const bad = (r.items || []).filter(x => x.g === 0).length;
+    return `<div class="hist"><img src="${r.thumb}"><div><b>${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}</b>
+      <div>${REFS[r.ref] ? REFS[r.ref].label : ''}${r.view === 'front' ? ' · 정면' : ''}${r.live ? ` · 실시간 ${r.live}회 평균` : ''} · 템포 ${r.tempo}:1${sc}${bad ? ` · 빨간 항목 ${bad}개` : ''}</div></div><div class="s">${shown(r.score)}</div></div>`;
+  }).join('');
+}
+renderHistory();
+
+/* ================= service worker / update ================= */
+let swReg = null;
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').then(r => { swReg = r; }).catch(e => console.warn(e));
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+}
+$('#updBtn').onclick = async () => {
+  const b = $('#updBtn'); b.textContent = '확인 중…';
+  try {
+    if (!swReg) { location.reload(); return; }
+    await swReg.update();
+    const w = swReg.waiting || swReg.installing;
+    if (w) { b.textContent = '새 버전 적용 중…'; w.postMessage('skipWaiting'); setTimeout(() => location.reload(), 1500); }
+    else { b.textContent = '최신 버전입니다'; setTimeout(() => b.textContent = '업데이트 확인', 2000); }
+  } catch (e) { b.textContent = '업데이트 확인'; alert('인터넷 연결을 확인해 주세요.'); }
+};
+
+/* ================= user settings: handedness, voice, club check ================= */
+const USER_KEY = 'jgm-user-v1';
+const FRONT_KEYS = ['headTopX', 'headImpX', 'hipTopX', 'hipImpX', 'tilt', 'headImpDy'];
+const FLEX = { L: 0, A: 1, R: 2, SR: 2.5, S: 3, X: 4 };
+function cleanUser(u) {
+  u = u && typeof u === 'object' ? u : {};
+  const f = u.fit && typeof u.fit === 'object' ? u.fit : {}, n = (v, a, b) => okNum(v) && v >= a && v <= b ? v : null;
+  const best = {}, front = {}, tp = b => b && okNum(b.tempo) && b.tempo > 1 && b.tempo < 7, okF = b => tp(b) && FRONT_KEYS.every(k => okNum(b[k])) && okRef(Object.assign({}, b, Object.fromEntries(REF_NUM.map(k => [k, 0]))));
+  const pick = (b, ks) => ({ date: String(b.date || '').replace(/[^\d-]/g, '').slice(0, 10), tempo: b.tempo, poses: b.poses, ...Object.fromEntries(ks.map(k => [k, b[k]])) });
+  for (const k in REFS_DEF) { const b = u.best && u.best[k], f2 = u.front && u.front[k]; if (tp(b) && okRef(b)) best[k] = pick(b, REF_NUM); if (okF(f2)) front[k] = pick(f2, FRONT_KEYS); }
+  return { hand: u.hand === 'L' ? 'L' : 'R', voice: u.voice !== false, view: u.view === 'front' ? 'front' : 'side', cmp: u.cmp === 'best' && (best.iron || best.driver || front.iron || front.driver) ? 'best' : 'pro', sens: u.sens === 'soft' ? 'soft' : 'normal', best, front,
+    fit: { h: n(f.h, 120, 220), w: n(f.w, 50, 120), i7: n(f.i7, 30, 45), dr: n(f.dr, 38, 50), lie: n(f.lie, -4, 4) || 0, hs: n(f.hs, 15, 65), flex: f.flex in FLEX ? f.flex : '' } };
+}
+let USER;
+try { USER = cleanUser(JSON.parse(localStorage.getItem(USER_KEY) || '{}')); } catch (e) { USER = cleanUser({}); }
+const saveUser = () => { try { localStorage.setItem(USER_KEY, JSON.stringify(USER)); return true; } catch (e) { console.error(e); return false; } };
+
+/* ================= club check =================
+   length: height bands of the PING color code chart, relative to a 37" 7-iron / 45.5" driver
+   lie: every 1/2" of length plays 1 deg more upright; wrist-to-floor shifts lie about 1 deg per inch (estimate around 49% of height)
+   flex: driver head speed bands (mph) L<72, A 72-83, R 84-96, S 97-104, X 105+ */
+const cm = inch => (inch * 2.54).toFixed(1);
+function lenAdj(h) { return h < 156 ? -1.5 : h < 161 ? -1 : h < 169 ? -.5 : h < 184 ? 0 : h < 192 ? .5 : h < 197 ? 1 : 1.5; }
+function clubCheck(f) {
+  const out = { rows: [], tips: [], say: { iron: '', driver: '' } };
+  if (!f.h) return null;
+  const adj = lenAdj(f.h), d7 = f.i7 ? +(f.i7 - 37 - adj).toFixed(2) : 0, need = f.w ? (f.w - f.h * .49) / 2.54 : 0;
+  const eff = +(f.lie + d7 * 2 - need).toFixed(1), left = +(eff - (d7 >= .5 ? Math.min(d7, 1) * 2 : 0)).toFixed(1);   // left: lie error once gripped down
+  const one = (key, name, own, base, tol) => {
+    const rec = base + adj;
+    if (!own) { out.rows.push([name + ' 길이', `권장 ${rec}인치 (${cm(rec)}cm)`, '내 길이를 넣으면 비교합니다', -1]); return 0; }
+    const d = +(own - rec).toFixed(2), g = Math.abs(d) < tol ? 2 : Math.abs(d) <= tol + .5 ? 1 : 0, far = key === 'iron' && left >= 1.5;
+    out.rows.push([name + ' 길이', `내 클럽 ${own}인치 · 권장 ${rec}인치`, g === 2 ? '맞습니다' : `${cm(Math.abs(d))}cm ${d > 0 ? '깁니다' : '짧습니다'}`, g]);
+    if (g < 2 && d > 0) {
+      const down = Math.min(d, 1);
+      out.tips.push([`${name}: 클럽이 길 때`, [`그립을 ${cm(down)}cm 내려 잡습니다.` + (d > 1 ? ' 한 번에 2.5cm보다 더 내려 잡지는 않습니다.' : ''), ...(far ? [] : ['내려 잡은 만큼 공에 조금 가까이 섭니다.']), '상체를 세우지 말고 평소만큼 숙입니다. 긴 클럽에 맞추려고 일어서면 임팩트 때 머리가 들립니다.']]);
+      out.say[key] = `${name}${key === 'iron' ? '이' : '가'} 조금 깁니다. 그립을 ${cm(down)}센티 내려 잡으세요.`;
+    } else if (g < 2) {
+      out.tips.push([`${name}: 클럽이 짧을 때`, ['그립은 끝에서 1cm만 남기고 길게 잡습니다.', '허리를 둥글게 말지 말고, 엉덩이를 뒤로 빼며 고관절에서 조금 더 숙입니다.', '무릎을 많이 굽혀 높이를 맞추지 않습니다. 스윙 중에 몸이 일어서기 쉽습니다.', far ? '팔을 뻗지 말고 편하게 늘어뜨립니다.' : '팔을 뻗지 말고 공에 조금 가까이 섭니다.']]);
+      out.say[key] = `${name}${key === 'iron' ? '이' : '가'} 조금 짧습니다. 그립을 길게 잡고 고관절에서 조금 더 숙이세요.`;
+    }
+    return d;
+  };
+  one('iron', '아이언', f.i7, 37, .5); one('driver', '드라이버', f.dr, 45.5, 1);
+  if (f.i7) {
+    const g = Math.abs(eff) < 1.5 ? 2 : Math.abs(eff) < 3 ? 1 : 0;
+    out.rows.push(['아이언 라이각', f.w ? `몸에 비해 약 ${Math.abs(eff).toFixed(1)}° ${eff > 0 ? '섬(업라이트)' : eff < 0 ? '누움(플랫)' : ''}` : `길이만 본 추정 ${eff > 0 ? '+' : ''}${eff}°`, g === 2 ? '큰 차이 없습니다' : eff > 0 ? '공이 왼쪽으로 가기 쉽습니다' : '공이 오른쪽으로 가기 쉽습니다', g]);
+    if (Math.abs(left) >= 1.5) out.tips.push(left > 0
+      ? ['라이각이 설 때 (앞쪽 끝이 들림)', ['팔을 편하게 늘어뜨려 손을 조금 낮춥니다.', '공에서 조금 떨어져 서서 클럽 바닥이 땅에 평평하게 놓이게 합니다.']]
+      : ['라이각이 누울 때 (뒤쪽 끝이 들림)', ['공에 조금 가까이 서고 손을 조금 높입니다.', '클럽 바닥이 땅에 평평하게 놓이는 손 높이를 찾아 매번 똑같이 섭니다.']]);
+  }
+  if (f.hs) {
+    const mph = f.hs * 2.23694, rec = mph < 72 ? 'L' : mph < 84 ? 'A' : mph < 97 ? 'R' : mph < 105 ? 'S' : 'X';
+    const d = f.flex ? FLEX[f.flex] - FLEX[rec] : null, g = d === null ? -1 : Math.abs(d) < 1 ? 2 : Math.abs(d) < 2 ? 1 : 0;
+    out.rows.push(['샤프트 강도', (f.flex ? `내 클럽 ${f.flex} · ` : '') + `권장 ${rec}`, g < 0 ? '내 강도를 넣으면 비교합니다' : g === 2 ? '맞습니다' : d > 0 ? '단단한 편입니다' : '부드러운 편입니다', g]);
+    if (d !== null && g < 2) out.tips.push(d > 0
+      ? ['샤프트가 단단할 때', ['세게 치려 하지 말고 백스윙을 끝까지 천천히 합니다.', '드라이버는 공을 반 개쯤 왼발 쪽에 두고 티를 조금 높입니다.']]
+      : ['샤프트가 부드러울 때', ['80% 힘으로 일정하게 칩니다.', '탑에서 급하게 내려오지 않습니다. 급하면 헤드가 늦거나 빨리 닫혀 방향이 흔들립니다.']]);
+  }
+  return out;
+}
+const FIT_IN = { h: '#fH', w: '#fW', i7: '#fI', dr: '#fD', hs: '#fS' };
+function openFit() {
+  for (const k in FIT_IN) $(FIT_IN[k]).value = USER.fit[k] ?? '';
+  $('#fL').value = String(USER.fit.lie); $('#fF').value = USER.fit.flex; show('fit'); drawFit();
+}
+function drawFit() {
+  const r = clubCheck(USER.fit), el = $('#fitOut');
+  if (!r) { el.innerHTML = ''; return; }
+  const col = g => g === 2 ? 'var(--good)' : g === 1 ? 'var(--warn)' : g === 0 ? 'var(--bad)' : 'var(--muted)';
+  el.innerHTML = '<div class="card"><h2>점검 결과</h2>' + r.rows.map(x => `<div class="item"><div class="dot" style="background:${col(x[3])}"></div><div><div class="t">${x[0]}: ${x[2]}</div><div class="v">${x[1]}</div></div></div>`).join('') + '</div>'
+    + '<div class="card"><h2>클럽을 못 바꿀 때 이렇게 서세요</h2>' + (r.tips.length ? r.tips.map(t => `<div class="ftip"><b>${t[0]}</b><ul class="guide">${t[1].map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('') : '<div class="sub">넣은 값에서는 자세를 따로 바꿀 것이 없습니다. 평소 자세로 치세요.</div>') + '</div>';
+}
+$('#fitOpen').onclick = openFit;
+$('#fitGo').onclick = () => {
+  const f = {}; const R = { h: [120, 220, '키는 120~220cm'], w: [50, 120, '손목 높이는 50~120cm'], i7: [30, 45, '7번 아이언은 30~45인치'], dr: [38, 50, '드라이버는 38~50인치'], hs: [15, 65, '헤드스피드는 초속 15~65m'] };
+  for (const k in FIT_IN) {
+    const s = $(FIT_IN[k]).value.trim().replace(',', '.'); if (!s) { f[k] = null; continue; }
+    let v = Number(s); if ((k === 'i7' || k === 'dr') && v >= 76) v = +(v / 2.54).toFixed(2);     // typed in cm
+    if (!(v >= R[k][0] && v <= R[k][1])) { toast(R[k][2] + ' 사이로 넣어 주세요'); return; } f[k] = v;
+  }
+  if (!f.h) { toast('키를 넣어 주세요'); return; }
+  f.lie = Number($('#fL').value); f.flex = $('#fF').value; USER = cleanUser(Object.assign({}, USER, { fit: f }));
+  const ok = saveUser(); drawFit(); $('#fitOut').scrollIntoView({ behavior: 'smooth' }); if (!ok) toast('저장 공간이 부족해 저장하지 못했습니다');
+};
+
+/* ================= live voice coaching ================= */
+let V = null, SW = [];      // V: running live session, SW: swings of the last session
+const cam = $('#cam');
+const NAME = { tempo: '템포', headTop: '백스윙 때 머리 높이', headImp: '임팩트 머리 높이', hip: '골반 위치', spine: '상체 기울기' };
+const nameOf = k => NAME[k] || (FT[k] ? FT[k][0] : k);
+const TALK = {
+  tempo: ['백스윙이 급합니다. 하나, 둘, 셋에 올리고 넷에 내려오세요.', '다운스윙이 늦습니다. 탑에서 멈추지 말고 하체부터 이어서 내려오세요.'],
+  headTop: ['백스윙 때 머리가 올라갑니다. 숙인 자세를 그대로 두고 어깨만 돌리세요.', '백스윙 때 머리가 내려갑니다. 무릎 각도를 그대로 두고 돌리세요.'],
+  headImp: ['칠 때 머리가 들립니다. 공 뒤 바닥을 끝까지 보세요.', '칠 때 머리가 많이 내려갑니다. 왼다리로 땅을 밀어 올리세요.'],
+  hip: ['골반이 뒤로 많이 빠집니다. 체중을 발 가운데에 두세요.', '골반이 공 쪽으로 밀려 나옵니다. 엉덩이를 뒤쪽 벽에 붙인다고 생각하세요.'],
+};
+let speakT = 0;
+function talk(text, done) {
+  $('#liveSay').textContent = text;
+  let ended = false; const fin = () => { if (!ended) { ended = true; clearTimeout(speakT); if (done) done(); } };
+  clearTimeout(speakT); speakT = setTimeout(fin, 1500 + text.length * 190);     // some phones never fire onend
+  if (!USER.voice || !('speechSynthesis' in window)) return;
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'ko-KR'; u.rate = 1.05;
+    const v = speechSynthesis.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v;
+    u.onend = fin; window.__lastU = u; speechSynthesis.speak(u);
+  } catch (e) { console.warn('speech', e); }
+}
+/* guidance: same sentence at most every 9 s, different ones at least 4 s apart */
+function guide(text, t) {
+  if (t < V.busy) return;
+  if (text === V.lastG && t - V.lastGt < 9) return;
+  if (t - V.lastGt < 4) return;
+  V.lastG = text; V.lastGt = t; V.busy = t + 1 + text.length * .16; talk(text);
+}
+const xy = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+/* position check on one frame; returns a sentence when something must change */
+function placeCheck(f, W, H, hand) {
+  const P = f.P, v = f.v, hip = xy(P[23], P[24]), sh = xy(P[11], P[12]), wr = xy(P[15], P[16]), L = Math.hypot(sh[0] - hip[0], sh[1] - hip[1]);
+  if (L < 5) return '안내선 안에 서 주세요.';
+  if (P[0][1] < H * .03) return '머리가 잘립니다. 폰을 조금 뒤로 옮기세요.';
+  if (Math.max(P[27][1], P[28][1]) > H * .975) return '발이 안 보입니다. 폰을 조금 뒤로 옮기세요.';
+  if ([0, 11, 12, 23, 24, 27, 28].some(j => P[j][0] < W * .03 || P[j][0] > W * .97)) return '몸이 옆으로 잘립니다. 화면 가운데에 서 주세요.';
+  if (Math.max(P[27][1], P[28][1]) - P[0][1] < H * .36) return '너무 멉니다. 폰을 조금 가까이 옮기세요.';
+  const seen = viewOf(P);
+  if (USER.view === 'front') return seen === 'front' ? '' : seen === 'back' ? '등 쪽에서 찍고 있습니다. 폰을 가슴 앞쪽으로 옮겨 주세요.' : '옆에서 찍고 있습니다. 폰을 가슴 앞쪽으로 옮겨 주세요.';
+  if (seen === 'front') return '정면에서 찍고 있습니다. 폰을 손 뒤쪽 옆으로 옮겨 주세요.';
+  if (seen === 'back') return '등 쪽에서 찍고 있습니다. 폰을 손 뒤쪽 옆으로 옮겨 주세요.';
+  const fw = (wr[0] - hip[0]) / L;
+  if (Math.abs(fw) > .3 && (fw > 0) !== (hand === 'R')) return '폰이 공이 날아가는 쪽에 있습니다. 위험하니 반대편으로 옮겨 주세요.';
+  return '';
+}
+/* swing detector: IDLE -> READY -> BACK -> POST -> (coach) -> IDLE. f = {t, P, v} or P null */
+function liveStep(f) {
+  const t = f.t;
+  if (V.state === 'POST') { if (t >= V.endAt) coach(); return; }
+  if (V.state === 'REST') return;
+  if (!f.P) {
+    if (!V.lostAt) V.lostAt = t;
+    if (V.state !== 'BACK' && t - V.lostAt > 1.5) { setLive('IDLE'); guide('사람이 보이지 않습니다. 안내선 안에 서 주세요.', t); }
+    if (V.state === 'BACK' && t - V.backAt > 5) setLive('IDLE');
+    return;
+  }
+  V.lostAt = 0;
+  const P = f.P, hip = xy(P[23], P[24]), sh = xy(P[11], P[12]), wr = xy(P[15], P[16]), L = Math.max(5, Math.hypot(sh[0] - hip[0], sh[1] - hip[1]));
+  const tr = V.trail; tr.push([t, wr[0], wr[1]]); while (tr.length && t - tr[0][0] > .8) tr.shift();
+  if (V.state === 'BACK') {
+    if (tr.length > 2) { const a = tr[tr.length - 3]; V.peak = Math.max(V.peak, wr[1] > a[2] ? Math.hypot(wr[0] - a[1], wr[1] - a[2]) / L / Math.max(.02, t - a[0]) : 0); }
+    if (wr[1] > hip[1] - .3 * L && t - V.backAt > .25) { if (V.peak >= (USER.sens === 'soft' ? 2.2 : 3.5)) { V.endAt = t + 1.1; setLive('POST'); } else { missed(t); } }
+    else if (t - V.backAt > 5) setLive('IDLE');
+    return;
+  }
+  if (V.state === 'READY') {
+    if (wr[1] < sh[1] + .3 * L) { V.backAt = t; V.peak = 0; setLive('BACK'); return; }
+    if (t - V.readyAt > 25) setLive('IDLE');
+    if (wr[1] < hip[1] - .1 * L) return;                // already moving up
+    if (placeCheck(f, V.W, V.H, USER.hand)) { V.badAt = V.badAt || t; if (t - V.badAt > 1) setLive('IDLE'); } else V.badAt = 0;
+    return;
+  }
+  // IDLE: check position, then wait for a still address
+  if (t < V.busy) return;
+  const bad = placeCheck(f, V.W, V.H, USER.hand);
+  if (bad) { V.badAt = V.badAt || t; if (t - V.badAt > .8) guide(bad, t); return; }
+  V.badAt = 0;
+  const still = t - tr[0][0] > .65 && Math.max(...tr.map(q => Math.hypot(q[1] - wr[0], q[2] - wr[1]))) < .13 * L;
+  const addr = wr[1] > hip[1] - .05 * L && (USER.view === 'front' ? Math.hypot(P[15][0] - P[16][0], P[15][1] - P[16][1]) < .4 * L : Math.abs(wr[0] - hip[0]) > .25 * L);
+  if (!addr) { if (t - V.lastGt > 6) guide('공 앞에 서서 어드레스 자세를 잡아 주세요.', t); return; }
+  if (!still) return;
+  const s = USER.hand === 'R' ? 1 : -1, ang = (a, b) => Math.atan2(a, b) * 180 / Math.PI, G = REFS[refKey].poses.addr;
+  const mine = ang(s * (sh[0] - hip[0]), hip[1] - sh[1]), ref = ang((G[11][0] + G[12][0]) / 2, -(G[11][1] + G[12][1]) / 2);
+  if (USER.view === 'side' && !V.posture && Math.abs(mine - ref) > 12) { V.posture = true; V.lastG = ''; V.lastGt = -99; guide(mine < ref ? '어드레스에서 상체를 조금 더 숙이세요. 엉덩이를 뒤로 빼면 됩니다.' : '어드레스에서 상체를 조금 세우세요.', t); return; }
+  V.readyAt = t; setLive('READY'); talk(SW.length ? '준비. 스윙하세요.' : '준비됐습니다. 스윙하세요.');
+}
+/* a movement that rose and fell but was too slow to count: two of them in a row -> accept softer swings from now on */
+function missed(t) {
+  LIVE.miss.push(+V.peak.toFixed(1)); logLine('실시간', ['스윙으로 보지 않음: 손 속도 ' + V.peak.toFixed(1)]); setLive('IDLE');
+  if (USER.sens !== 'soft' && V.peak >= 2.2 && ++V.slow >= 2) { USER.sens = 'soft'; LIVE.auto = true; saveUser(); syncUser(); V.lastG = ''; V.lastGt = -99; guide('약한 스윙도 인식하도록 맞췄습니다. 다시 한 번 해 주세요.', t); }
+}
+let LIVE = { miss: [], auto: false, fail: 0 };
+const ST_TXT = { IDLE: '자리 확인', READY: '준비됨', BACK: '스윙 중', POST: '스윙 중', REST: '코칭' };
+function setLive(s) { V.state = s; if (s === 'IDLE') { V.trail.length = 0; V.badAt = 0; } $('#liveState').textContent = ST_TXT[s]; $('#live').dataset.s = s; }
+
+/* uneven camera frames -> even 60 per second, short gaps filled in */
+function evenFrames(F) {
+  const A = F.filter(f => f.p), out = []; if (A.length < 8) return out;
+  let i = 0;
+  for (let t = A[0].t; t <= A[A.length - 1].t; t += 1 / 60) {
+    while (i < A.length - 2 && A[i + 1].t < t) i++;
+    const a = A[i], b = A[i + 1], u = Math.min(1, Math.max(0, (t - a.t) / Math.max(1e-4, b.t - a.t)));
+    if (b.t - a.t > .3) continue;
+    out.push({ t, p: a.p.map((q, j) => [q[0] + (b.p[j][0] - q[0]) * u, q[1] + (b.p[j][1] - q[1]) * u, Math.min(q[2], b.p[j][2])]) });
+  }
+  return out;
+}
+function coach() {
+  const from = V.backAt - 1.8, raw = V.buf.filter(f => f.t >= from), fps = raw.length / Math.max(.1, raw[raw.length - 1].t - raw[0].t);
+  setLive('REST');
+  const back = () => { if (V) { V.busy = V.now + .4; setLive('IDLE'); } };
+  let s;
+  try {
+    s = { live: true, W: V.W, H: V.H, vw: cam.videoWidth, vh: cam.videoHeight, frames: evenFrames(raw), refKey, view: USER.view, hand: USER.hand, shot: null, peak: V.peak, source: '실시간 코칭', duration: raw[raw.length - 1].t - raw[0].t, date: new Date().toISOString(), fps, anaMs: 0 };
+    S_W = s.W; S_H = s.H; s.F = prep(s); s.K = detectPhases(s.F); s.M = measure(s);
+    if (!(s.M.bs > .25 && s.M.ds > .08 && s.M.ds < 1.2)) throw new Error('swing time ' + s.M.bs.toFixed(2) + '/' + s.M.ds.toFixed(2));
+  } catch (e) { console.warn('live swing', e); LIVE.fail++; talk('스윙을 정확히 읽지 못했습니다. 한 번 더 해 주세요.', back); return; }
+  liveJudge(s);
+  s.shots = {}; for (const k of PHK) { const t = s.F[s.K[k]].t; let b = null; for (const q of V.pool) if (q.t && (!b || Math.abs(q.t - t) < Math.abs(b.t - t))) b = q; if (b && Math.abs(b.t - t) < .12) { const c = document.createElement('canvas'); c.width = b.c.width; c.height = b.c.height; c.getContext('2d').drawImage(b.c, 0, 0); s.shots[k] = c; } }
+  const prev = SW[SW.length - 1]; SW.push(s); if (SW.length > 30) delete SW[SW.length - 31].shots;
+  s.say = coachText(s, prev); $('#liveCnt').textContent = `${SW.length}회` + (s.J.score === null ? '' : ` · ${s.J.score}점`);
+  drawLiveTop(s); talk(s.say, back);
+}
+function liveJudge(s) {
+  // a 30 fps camera cannot place start/top/impact exactly, so live tempo gets 0.3 of slack before it is called a fault
+  const R = refOf(s), d = s.M.tempo - R.tempo, ease = d - Math.sign(d) * Math.min(.3, Math.abs(d));
+  s.J = judgeS(s, Object.assign({}, s.M, { tempo: s.M.tempo > 1.2 && s.M.tempo < 6 ? R.tempo + ease : s.M.tempo })); const tp = s.J.items.find(i => i.key === 'tempo'); tp.val = tp.val.replace(/내 스윙 [\d.]+/, '내 스윙 ' + s.M.tempo.toFixed(1));
+  if (s.fps < 20) { const x = s.J.items.find(i => i.key === 'tempo'); x.g = -1; x.msg = '카메라 처리 속도가 느려 템포 판정을 뺐습니다.'; x.drill = ''; s.J.score = scoreOf(s.J.items); }
+}
+function coachText(s, prev) {
+  const R = refOf(s), M = s.M, front = s.view === 'front', d = front ? Object.assign({ tempo: M.tempo - R.tempo }, Object.fromEntries(s.J.items.map(i => [i.key, i.d]).filter(q => q[1] !== undefined))) : { tempo: M.tempo - R.tempo, headTop: M.headTopDy - R.headTopDy, headImp: M.headImpDy - R.headImpDy, hip: M.hipImpDx - R.hipImpDx };
+  const talk1 = k => front && FT[k] ? s.J.items.find(i => i.key === k).msg : mirrorTxt(TALK[k][d[k] < 0 ? 0 : 1], s.hand);
+  const its = s.J.items.filter(i => i.g >= 0 && (i.key in TALK || (front && FT[i.key]))), low = Math.min(...its.map(i => i.g));
+  let out = '';
+  if (prev && prev.key) { const now = its.find(i => i.key === prev.key), was = prev.J.items.find(i => i.key === prev.key); if (now && was && now.g > was.g) out = nameOf(prev.key) + ', 좋아졌습니다. '; }
+  if (front && !frontRef(s.refKey) && !(low < 2)) { const h = M.headTopX; return out + `측정했습니다. 백스윙 때 머리가 ${Math.abs(h) < 3 ? '거의 제자리입니다' : (h > 0 ? '타깃 쪽으로 ' : '타깃 반대쪽으로 ') + Math.abs(h).toFixed(0) + '퍼센트 움직였습니다'}. 잘 맞았으면 나중에 내 베스트로 등록하세요.`; }
+  if (!its.length) return out + '측정했습니다. 한 번 더 하세요.';
+  if (low === 2) return (out || '좋습니다. ') + '기준과 비슷한 스윙입니다. 이 느낌으로 한 번 더 하세요.';
+  // the point coached last time stays the topic while it is still among the worst
+  const w = its.find(i => i.g === low && prev && i.key === prev.key) || its.find(i => i.g === low);
+  s.key = w.key; if (prev && prev.key === w.key) out = out ? nameOf(w.key) + ', 조금 나아졌지만 아직 남아 있습니다. ' : '같은 문제가 이어집니다. ';
+  return out + talk1(w.key);
+}
+function drawLiveTop(s) { $('#liveTip').textContent = s.key ? nameOf(s.key) : s.J.score === null ? '측정' : '좋은 스윙'; }
+
+function liveLoop(now, meta) {
+  if (!V || V.stop) return;
+  try {
+    const t = Math.max(V.now + .001, ((meta && meta.captureTime) || now) / 1000);
+    if (cam.videoWidth && (cam.videoWidth !== V.vw || cam.videoHeight !== V.vh)) {
+      V.vw = cam.videoWidth; V.vh = cam.videoHeight; const sc = Math.min(1, Math.min(640, DEV.side) / Math.max(V.vw, V.vh));
+      V.W = work.width = Math.round(V.vw * sc); V.H = work.height = Math.round(V.vh * sc); const o = $('#liveCv'); o.width = V.W; o.height = V.H; V.buf.length = 0; V.pool.length = 0; setLive('IDLE');
+    }
+    if (V.vw) {
+      const c0 = performance.now(); wctx.drawImage(cam, 0, 0, V.W, V.H);
+      TS = Math.max(TS + 1, TS + Math.round((t - (V.now || t)) * 1000)); const r = V.lm.detectForVideo(work, TS), l = r.landmarks && r.landmarks[0];
+      const ms = performance.now() - c0; ENG.ms = ENG.ms ? ENG.ms * .9 + ms * .1 : ms; V.now = t;
+      const f = { t, p: l ? l.map(q => [q.x, q.y, q.visibility ?? 1]) : null }; V.buf.push(f); while (V.buf[0].t < t - 9) V.buf.shift();
+      if (t - V.shotAt > .03) {        // small pictures of the last seconds, reused in a ring
+        V.shotAt = t; let q = V.pool.length < 150 ? null : V.pool[V.pi++ % 150];
+        if (!q) { const c = document.createElement('canvas'), k = 427 / Math.max(V.W, V.H); c.width = Math.round(V.W * k); c.height = Math.round(V.H * k); q = { c }; V.pool.push(q); }
+        q.t = t; q.c.getContext('2d').drawImage(work, 0, 0, q.c.width, q.c.height);
+      }
+      const g = $('#liveCv').getContext('2d'); g.clearRect(0, 0, V.W, V.H);
+      const P = l ? f.p.map(q => [q[0] * V.W, q[1] * V.H]) : null; if (P) drawSkel(g, P, '#ffcf33', Math.max(3, V.W / 110));
+      if (V.vw > V.vh && matchMedia('(pointer:coarse)').matches) guide('폰을 세로로 세워 주세요.', t); else liveStep({ t, P, v: l ? f.p.map(q => q[2]) : null });
+    }
+  } catch (e) { console.error(e); landmarkerP = null; stopLive('분석 중 문제가 생겨 멈췄습니다. 다시 시작해 주세요.'); getLandmarker().catch(() => {}); return; }
+  nextFrame();
+}
+function nextFrame() { if (V && !V.stop) { if (cam.requestVideoFrameCallback) cam.requestVideoFrameCallback(liveLoop); else requestAnimationFrame(n => liveLoop(n)); } }
+async function startLive() {
+  if (V) return;
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { alert('이 브라우저에서는 카메라를 쓸 수 없습니다. 아이폰은 사파리, 안드로이드는 크롬으로 열어 주세요.'); return; }
+  const me = V = { state: 'IDLE', buf: [], trail: [], pool: [], pi: 0, shotAt: 0, now: 0, busy: 1e9, lastG: '', lastGt: -99, badAt: 0, lostAt: 0, vw: 0, vh: 0, peak: 0 };
+  SW = []; LIVE = { miss: [], auto: false, fail: 0 }; me.slow = 0; show('live'); $('#toast').classList.remove('on'); $('#live .gl:not(.gf)').style.display = USER.view === 'front' ? 'none' : ''; $('#live .gf').style.display = USER.view === 'front' ? '' : 'none'; $('#live .gl:not(.gf)').style.transform = 'translateX(-50%)' + (USER.hand === 'L' ? ' scaleX(-1)' : ''); setLive('IDLE'); $('#liveCnt').textContent = '0회'; $('#liveTip').textContent = '';
+  const fit = clubCheck(USER.fit), intro = '코칭을 시작합니다. ' + ((fit && fit.say[refKey]) || '');
+  let spoke; const intro1 = new Promise(r => spoke = r); talk(intro, spoke);     // first speech must start inside the tap
+  try {
+    me.stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 720 }, resizeMode: { ideal: 'none' }, frameRate: { ideal: 60 } } });
+    if (V !== me) { me.stream.getTracks().forEach(x => x.stop()); return; }
+    me.stream.getVideoTracks()[0].onended = () => { if (V === me) stopLive('카메라 연결이 끊겨 코칭을 멈췄습니다.'); };
+    cam.srcObject = me.stream; await cam.play();
+  } catch (e) {
+    if (V !== me) return; console.error(e); const m = e.name === 'NotAllowedError' ? '카메라 사용이 막혀 있습니다. 휴대폰 설정에서 카메라를 허용한 뒤 다시 눌러 주세요.' : '카메라를 켜지 못했습니다. 다른 앱이 카메라를 쓰고 있는지 확인해 주세요.'; endLive(); show('home'); alert(m); return;
+  }
+  try { me.lm = await getLandmarker(); } catch (e) { if (V === me) { endLive(); show('home'); alert('분석 엔진을 불러오지 못했습니다. 처음 한 번은 인터넷 연결이 필요합니다.'); } return; }
+  try { me.wake = await navigator.wakeLock.request('screen'); } catch (e) { /* older phones */ }
+  if (V !== me) { if (me.wake) me.wake.release(); return; }
+  nextFrame(); await intro1; if (V === me) me.busy = me.now + .3;
+}
+function endLive() {
+  if (!V) return; const v = V; v.stop = true; V = null; clearTimeout(speakT);
+  if (v.stream) v.stream.getTracks().forEach(x => x.stop()); cam.srcObject = null; if (v.wake) v.wake.release().catch(() => {});
+  if ('speechSynthesis' in window) speechSynthesis.cancel(); v.pool.length = 0;
+}
+function stopLive(msg) { endLive(); if (SW.length) showSum(); else show('home'); if (msg) toast(msg); }
+const avgScore = q => { const z = q.filter(s => s.J.score !== null); return z.length ? Math.round(z.reduce((a, s) => a + s.J.score, 0) / z.length) : null; };
+function showSum() {
+  show('liveSum'); const q = SW, avg = avgScore(q), cnt = {}; q.forEach(s => { if (s.key) cnt[s.key] = (cnt[s.key] || 0) + 1; });
+  const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
+  $('#sumHead').innerHTML = `<div class="verdict">${avg === null ? '' : `<div class="board"><span class="num">${avg}</span><small>평균</small></div>`}<div><div style="font-size:20px;font-weight:800">스윙 ${q.length}회</div><div style="margin-top:4px">${top ? `가장 자주 나온 문제: ${nameOf(top)} (${cnt[top]}회)` : '큰 문제 없이 마쳤습니다'}</div></div></div>`;
+  $('#sumList').innerHTML = q.map((s, i) => `<button class="srow" data-i="${i}"><b>${i + 1}</b><span>${s.key ? nameOf(s.key) : s.J.score === null ? '측정' : '좋은 스윙'}${s.shot ? ' · ' + SHOTS[s.shot] : ''}<small>템포 ${s.M.tempo.toFixed(1)} : 1</small></span><strong>${shown(s.J.score)}</strong></button>`).join('');
+  $$('#sumList .srow').forEach(b => b.onclick = async () => { S = SW[+b.dataset.i]; show('result'); await renderResult(); });
+}
+$('#sumSave').onclick = () => {
+  if (!SW.length) return; const q = SW, n = q.length, av = f => q.reduce((a, s) => a + f(s), 0) / n, last = q[n - 1], c = document.createElement('canvas'); c.width = 90; c.height = 160;
+  const x = c.getContext('2d'), sh = last.shots && last.shots.top; if (sh) x.drawImage(sh, 0, 0, 90, 160); else { x.fillStyle = '#0a5a3d'; x.fillRect(0, 0, 90, 160); }
+  const items = last.J.items.map(i => { const g = q.map(s => s.J.items.find(z => z.key === i.key).g).filter(z => z >= 0); return { k: i.key, g: g.length ? Math.round(g.reduce((a, b) => a + b, 0) / g.length) : -1 }; });
+  const rec = { date: q[0].date, ref: last.refKey, view: last.view, live: n, score: avgScore(q), tempo: +av(s => s.M.tempo).toFixed(2), items, screen: {}, thumb: c.toDataURL('image/jpeg', .6), m: Object.fromEntries((last.view === 'front' ? FRONT_NUM : ['headTopDy', 'headImpDy', 'hipImpDx', 'spineDelta']).map(k => [k, +av(s => s.M[k]).toFixed(1)])) };
+  const h = loadHist().filter(r => r.date !== rec.date); h.unshift(rec); while (h.length > 40) h.pop();
+  try { localStorage.setItem(HIST_KEY, JSON.stringify(h)); toast('이번 연습을 저장했습니다'); } catch (e) { toast('저장 공간이 부족해 저장하지 못했습니다'); }
+};
+$('#sumHome').onclick = () => { show('home'); renderHistory(); };
+$('#liveOpen').onclick = () => show('livePre');
+$('#preBack').onclick = () => show('home');
+$('#liveStart').onclick = startLive;
+$('#liveStop').onclick = () => stopLive();
+$('#voiceTest').onclick = () => { const o = USER.voice; USER.voice = true; talk('들리시나요? 이 크기로 코칭합니다.'); USER.voice = o; };
+function syncUser() { $$('#handSeg button').forEach(b => b.classList.toggle('on', b.dataset.hand === USER.hand)); $('#voiceChk').checked = USER.voice; document.body.dataset.v = USER.view; document.body.classList.toggle('left', USER.hand === 'L'); $$('#viewSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === USER.view));
+  $$('#viewSeg button').forEach(b => b.classList.toggle('on', b.dataset.view === USER.view)); $$('#cmpSeg button').forEach(b => b.classList.toggle('on', b.dataset.cmp === USER.cmp)); $('#sensSel').value = USER.sens;
+  const fr = USER.view === 'front', L = k => REFS_DEF[k].label, has = Object.keys(fr ? USER.front : USER.best);
+  $('#cmpNote').textContent = USER.cmp === 'best' ? (has.length ? `내 베스트 등록: ${has.map(L).join(', ')}. 등록하지 않은 클럽은 참고 스윙과 비교합니다.` : '이 방향은 등록한 내 베스트가 없어 참고 스윙과 비교합니다.') : '참고 영상 하나에서 잰 스윙입니다.';
+  if (fr && refKey === 'driver' && !USER.front.driver) $('#cmpNote').textContent = '정면 드라이버는 아직 참고 스윙이 없습니다. 템포만 판정하고, 내 베스트를 등록하면 비교합니다.';
+  $('#prePos').innerHTML = fr ? '폰이 <b>가슴 쪽 정면</b> 3~4m에 있습니다. 공이 튈 수 있으니 폰만 두세요.' : '폰이 <b>손 뒤쪽 옆</b> 3~4m에서 타깃을 봅니다.'; }
+$$('#handSeg button').forEach(b => b.onclick = () => { USER.hand = b.dataset.hand; saveUser(); syncUser(); });
+$('#voiceChk').onchange = e => { USER.voice = e.target.checked; saveUser(); };
+document.addEventListener('visibilitychange', () => { if (document.hidden && V && V.stream) stopLive('화면이 꺼져 코칭을 멈췄습니다'); });
+/* ================= comparison target: reference swing or my own best ================= */
+function applyBest() { for (const k in REFS) { const b = USER.cmp === 'best' && USER.best[k]; if (b) REFS[k] = Object.assign({}, REFS[k], b, { label: REFS_DEF[k].label, mine: true }); } }
+function applyAll() { applyDev(); applyBest(); }
+applyAll();
+const scoreOf = items => { const q = items.filter(i => i.g >= 0); return q.length < 2 ? null : Math.round(q.reduce((a, i) => a + i.g, 0) / (q.length * 2) * 100); };
+function shown(v) { return v === null || v === undefined ? '-' : v; }     // hoisted: the history list is drawn before this line runs
+
+/* ================= front view (camera facing the chest) =================
+   + means toward the target. Iron reference: posture values measured from one front-view reference video; there is none for the driver yet. */
+const FRONT_REF = {"iron":{"headTopX":-8.1,"headImpX":-6.4,"hipTopX":-1.4,"hipImpX":14.3,"tilt":22.3,"headImpDy":-3.3,"poses":{"addr":[[-0.023,-1.208],[0.013,-1.294],[0.038,-1.305],[0.064,-1.313],[-0.063,-1.289],[-0.091,-1.294],[-0.117,-1.301],[0.086,-1.338],[-0.172,-1.316],[0.02,-1.169],[-0.069,-1.167],[0.324,-1.029],[-0.385,-0.97],[0.242,-0.435],[-0.274,-0.358],[0.123,0.163],[-0.084,0.235],[0.114,0.334],[-0.075,0.393],[0.074,0.358],[-0.026,0.413],[0.073,0.288],[-0.021,0.341],[0.235,-0.003],[-0.235,0.003],[0.397,0.995],[-0.395,0.988],[0.588,1.948],[-0.587,1.91],[0.534,2.078],[-0.561,2.033],[0.761,2.275],[-0.667,2.264]],"top":[[-0.187,-1.306],[-0.128,-1.376],[-0.103,-1.378],[-0.078,-1.38],[-0.192,-1.379],[-0.208,-1.382],[-0.224,-1.387],[-0.027,-1.369],[-0.221,-1.382],[-0.135,-1.251],[-0.226,-1.252],[0.076,-1.077],[-0.299,-1.028],[-0.224,-1.173],[-0.323,-0.547],[-0.527,-1.672],[-0.347,-0.14],[-0.527,-1.772],[-0.366,-0.017],[-0.467,-1.779],[-0.353,0.007],[-0.459,-1.741],[-0.338,-0.04],[0.175,0.094],[-0.204,0.105],[0.34,1.1],[-0.452,0.98],[0.595,1.943],[-0.6,1.887],[0.55,2.057],[-0.554,1.997],[0.736,2.263],[-0.688,2.222]],"imp":[[-0.064,-1.241],[-0.06,-1.314],[-0.04,-1.318],[-0.021,-1.323],[-0.114,-1.3],[-0.141,-1.295],[-0.162,-1.29],[-0.017,-1.324],[-0.196,-1.258],[-0.008,-1.194],[-0.087,-1.165],[0.203,-1.028],[-0.251,-0.842],[0.365,-0.488],[-0.08,-0.232],[0.374,-0.024],[0.262,0.209],[0.417,0.136],[0.319,0.343],[0.389,0.142],[0.346,0.329],[0.35,0.102],[0.327,0.274],[0.303,0.08],[-0.018,0.12],[0.438,0.984],[0.012,1.08],[0.616,1.923],[-0.585,1.798],[0.542,2.046],[-0.663,1.837],[0.796,2.265],[-0.682,2.265]],"fin":[[0.493,-1.403],[0.461,-1.462],[0.445,-1.468],[0.429,-1.474],[0.501,-1.455],[0.509,-1.454],[0.515,-1.455],[0.405,-1.457],[0.505,-1.444],[0.465,-1.355],[0.499,-1.345],[0.264,-1.049],[0.639,-1.085],[-0.149,-0.922],[0.515,-0.852],[-0.198,-1.286],[0.308,-1.111],[-0.251,-1.418],[0.234,-1.242],[-0.187,-1.424],[0.201,-1.267],[-0.158,-1.379],[0.234,-1.194],[0.4,-0.003],[0.503,0.002],[0.334,0.916],[0.269,0.942],[0.587,1.88],[-0.386,1.741],[0.525,2.041],[-0.499,1.754],[0.862,2.105],[-0.519,2.164]]}}};
+/* what a front swing is compared with: my best when chosen, else the reference, else my best, else nothing */
+function frontRef(k) { const b = USER.front[k], r = FRONT_REF[k]; return (USER.cmp === 'best' || !r) && b ? Object.assign({ label: REFS_DEF[k].label, mine: true }, b) : r ? Object.assign({ label: REFS_DEF[k].label, tempo: DEV.tempo }, r) : null; }
+const FRONT_NUM = ['headTopX', 'headImpX', 'hipTopX', 'hipImpX', 'tilt', 'headImpDy'];
+function measure(s) {
+  const M = computeMetrics(s.F, s.K); if (s.view !== 'front') return M;
+  const F = s.F, K = s.K, dir = s.hand === 'L' ? -1 : 1, hip = P => mid(P, 23, 24), head = P => mid(P, 7, 8), h0 = avgPt(F, K.addr, head);     // ear centre: turning the face is not counted as moving the head
+  const dx = (i, fn, o) => dir * (avgPt(F, i, fn)[0] - o[0]) / M.L * 100;
+  M.facing = dir; M.headTopX = dx(K.top, head, h0); M.headImpX = dx(K.imp, head, h0); M.hipTopX = dx(K.top, hip, M.hipA); M.hipImpX = dx(K.imp, hip, M.hipA);
+  const lead = avgPt(F, K.imp, P => P[s.hand === 'L' ? 12 : 11]), trail = avgPt(F, K.imp, P => P[s.hand === 'L' ? 11 : 12]);
+  M.tilt = Math.atan2(trail[1] - lead[1], Math.abs(trail[0] - lead[0])) * 180 / Math.PI;
+  M.poses = Object.fromEntries(PHK.map(k => [k, F[K[k]].P.map(p => [+(dir * (p[0] - M.hipA[0]) / M.L).toFixed(3), +((p[1] - M.hipA[1]) / M.L).toFixed(3)])]));
+  return M;
+}
+const FT = {
+  headTopX: ['백스윙 때 머리 좌우', 'headTopUp', '머리가 타깃 반대쪽으로 더 밀렸습니다. 머리 중심을 두고 몸통을 돌리세요.', '머리가 타깃 쪽으로 더 쏠렸습니다. 오른쪽 어깨를 뒤로 충분히 돌리세요.'],
+  headImpX: ['임팩트 때 머리 좌우', 'headImp', '칠 때 머리가 타깃 반대쪽에 더 남았습니다. 체중을 왼발로 옮기며 치세요.', '칠 때 머리가 타깃 쪽으로 더 나갔습니다. 머리는 공 뒤에 두고 치세요.'],
+  hipTopX: ['백스윙 때 골반 좌우', 'hipImp', '백스윙 때 골반이 타깃 반대쪽으로 더 밀렸습니다. 밀지 말고 제자리에서 돌리세요.', '백스윙 때 골반이 타깃 쪽으로 더 갔습니다. 오른발에 체중을 조금 더 실으세요.'],
+  hipImpX: ['임팩트 때 골반 좌우', 'hipImp', '칠 때 골반이 타깃 쪽으로 덜 갔습니다. 하체부터 왼발로 옮기세요.', '칠 때 골반이 타깃 쪽으로 더 밀렸습니다. 왼쪽 벽에 기대듯 멈추고 돌리세요.'],
+  tilt: ['임팩트 때 어깨 기울기', 'spine', '어깨 기울기가 작습니다. 덮어 치지 않는지 보세요.', '어깨 기울기가 큽니다. 오른쪽 어깨가 처지지 않는지 보세요.'],
+  headImpDy: ['임팩트 머리 높이', 'headImp', '칠 때 머리가 들립니다. 공 뒤 바닥을 끝까지 보세요.', '칠 때 머리가 많이 내려갑니다. 왼다리로 땅을 밀어 올리세요.'],
+};
+const mirrorTxt = (t, hand) => hand === 'L' ? t.replace(/왼|오른/g, m => m === '왼' ? '오른' : '왼') : t;
+function judgeFront(M, B, hand) {
+  const side = judge(Object.assign({ headTopDy: 0, headImpDy: 0, hipImpDx: 0, spineDelta: 0 }, M), Object.assign({}, REFS_DEF.iron, B ? { tempo: B.tempo, mine: !!B.mine } : { tempo: DEV.tempo }));
+  const items = [side.items.find(i => i.key === 'tempo')];
+  for (const k of FRONT_NUM) {
+    const [name, th, neg, pos] = FT[k], deg = k === 'tilt', u = deg ? '°' : '%', v = M[k], d = !B ? 0 : k === 'headTopX' && !B.mine && v > B[k] ? Math.max(0, v - Math.max(0, B[k])) : v - B[k], g = B ? grade(d, TH[th]) : -1;
+    const say = x => deg ? x.toFixed(0) + u : k === 'headImpDy' ? (x < 0 ? '올라감 ' : '내려감 ') + Math.abs(x).toFixed(0) + u : Math.abs(x) < .5 ? '제자리' : (x > 0 ? '타깃 쪽 ' : '타깃 반대쪽 ') + Math.abs(x).toFixed(0) + u;
+    items.push({ key: k, name, g, d, val: say(v) + (B ? (B.mine ? ' · 내 베스트 ' : ' · 기준 ') + say(B[k]) : '') + (deg ? '' : ' (몸통 길이 기준)'), msg: g < 0 ? '측정값입니다. 내 베스트를 등록하면 비교합니다.' : g === 2 ? (B.mine ? '내 베스트와' : '기준과') + ' 비슷합니다.' : mirrorTxt(d < 0 ? neg : pos, hand), drill: '' });
+  }
+  return { items, score: scoreOf(items) };
+}
+const judgeS = (s, M) => s.view === 'front' ? judgeFront(M, frontRef(s.refKey), s.hand) : judge(M, REFS[s.refKey]);
+const refOf = s => s.view === 'front' ? (frontRef(s.refKey) || { label: REFS_DEF[s.refKey].label, tempo: DEV.tempo }) : REFS[s.refKey];
+/* does the picture match the chosen camera direction? shoulder and hip width against torso length */
+function viewOf(P) { const h = mid(P, 23, 24), s = mid(P, 11, 12), L = Math.hypot(s[0] - h[0], s[1] - h[1]) || 1, w = (P[11][0] - P[12][0]) / L, b = Math.abs(P[23][0] - P[24][0]) / L; return Math.abs(w) > .58 || b > .42 ? (w > 0 ? 'front' : 'back') : 'side'; }
+
+/* ================= my best ================= */
+function saveBest() {
+  if (!S || !S.M) return;
+  const front = S.view === 'front', box = front ? USER.front : USER.best, nm = `${front ? '정면' : '측면'} ${REFS_DEF[S.refKey].label}`;
+  if (S.K.manual) { toast('네 장면을 먼저 ◀ ▶ 로 맞춰 주세요'); return; }
+  if (!(S.M.tempo > 1.2 && S.M.tempo < 6)) { toast('템포가 정상 범위인 스윙만 등록할 수 있습니다'); return; }
+  if (!confirm(`이 스윙을 ${nm} 「내 베스트」로 등록할까요?` + (box[S.refKey] ? ' 전에 등록한 것은 바뀝니다.' : ''))) return;
+  const b = { date: new Date().toLocaleDateString('sv'), tempo: +S.M.tempo.toFixed(2), poses: clone(S.M.poses) }; for (const n of front ? FRONT_NUM : REF_NUM) b[n] = +S.M[n].toFixed(1);
+  box[S.refKey] = b; USER.cmp = 'best'; const ok = saveUser(); syncUser(); rejudge(); renderResult(); toast(ok ? '내 베스트로 등록했습니다' : '저장 공간이 부족해 저장하지 못했습니다');
+}
+$('#bestBtn').onclick = saveBest;
+$$('#cmpSeg button').forEach(b => b.onclick = () => {
+  if (b.dataset.cmp === 'best' && !Object.keys(USER.view === 'front' ? USER.front : USER.best).length) { toast('분석 결과에서 「내 베스트로 등록」을 먼저 눌러 주세요'); return; }
+  USER.cmp = b.dataset.cmp; saveUser(); syncUser(); rejudge();
+});
+$$('#viewSeg button').forEach(b => b.onclick = () => { USER.view = b.dataset.view; saveUser(); syncUser(); });
+$('#sensSel').onchange = e => { USER.sens = e.target.value; saveUser(); };
+
+/* ================= ball result -> likely causes ================= */
+const SHOTS = { ok: '똑바로', pull: '왼쪽으로 똑바로', push: '오른쪽으로 똑바로', hook: '왼쪽으로 휨', slice: '오른쪽으로 휨', fat: '뒤땅', thin: '얇게 맞음' };
+/* right-handed wording; mirrored for left-handed players */
+const WHY = {
+  pull: ['어깨가 먼저 열리며 바깥에서 안으로 치는지', '공이 너무 왼발 쪽에 있는지', '클럽이 서 있는지 (라이각)'],
+  push: ['체중이 오른발에 남는지', '공이 너무 오른발 쪽에 있는지', '클럽이 누워 있는지 (라이각)'],
+  hook: ['왼손 등이 너무 많이 보이게 강하게 잡았는지', '칠 때 손목이 빨리 돌아 페이스가 닫히는지', '클럽이 서 있는지 (라이각)'],
+  slice: ['그립을 약하게 잡아 페이스가 열리는지', '어깨가 먼저 열리며 깎아 치는지', '샤프트가 너무 단단하지 않은지'],
+  fat: ['칠 때 체중이 오른발에 남는지', '손목이 일찍 풀리는지', '공이 너무 왼발 쪽에 있는지'],
+  thin: ['칠 때 몸이 일어서는지', '팔을 당기는지', '공을 띄우려고 퍼 올리는지'],
+};
+function shotCauses(s) {
+  const lh = s.hand === 'L', sw = { pull: 'push', push: 'pull', hook: 'slice', slice: 'hook' }, t = lh && sw[s.shot] ? sw[s.shot] : s.shot; if (!WHY[t]) return null;
+  const M = s.M, R = refOf(s), seen = [], bad = k => { const i = s.J.items.find(x => x.key === k); return i && i.g >= 0 && i.g < 2; };
+  const imp = M.headImpDy - (R.headImpDy ?? 0), side = s.view !== 'front';
+  if (bad('headImp') || bad('headImpDy')) { if (t === 'thin' && imp < 0) seen.push('임팩트 때 머리가 들렸습니다. 얇게 맞는 것과 맞아떨어집니다.'); if (t === 'fat' && imp > 0) seen.push('임팩트 때 머리가 내려갔습니다. 뒤땅과 맞아떨어집니다.'); }
+  if (side && bad('hip') && M.hipImpDx > R.hipImpDx && ['push', 'hook', 'thin'].includes(t)) seen.push('골반이 공 쪽으로 밀려 나왔습니다. 팔이 지나갈 공간이 줄어 이런 공이 나올 수 있습니다.');
+  if (bad('tempo') && M.tempo < R.tempo && ['pull', 'slice'].includes(t)) seen.push('백스윙이 급합니다. 상체가 먼저 덤비면 이런 공이 나오기 쉽습니다.');
+  if (!side && bad('hipImpX') && M.hipImpX < R.hipImpX && ['push', 'fat'].includes(t)) seen.push('칠 때 골반이 타깃 쪽으로 덜 갔습니다. 체중이 뒤에 남은 것과 맞아떨어집니다.');
+  const fit = clubCheck(USER.fit); if (fit) { const lie = fit.rows.find(x => x[0] === '아이언 라이각'), fx = fit.rows.find(x => x[0] === '샤프트 강도');
+    if (s.refKey === 'iron' && lie && lie[3] >= 0 && lie[3] < 2) { const up = lie[1].includes('섬') || lie[1].includes('+'); if (up ? ['pull', 'hook'].includes(t) : ['push', 'slice'].includes(t)) seen.push(`클럽 점검에서 아이언 라이각이 ${up ? '서' : '누워'} 있게 나왔습니다. 같은 방향으로 영향을 줍니다.`); }
+    if (s.refKey === 'driver' && fx && fx[3] >= 0 && fx[3] < 2 && fx[2].includes('단단') && ['push', 'slice'].includes(t)) seen.push('클럽 점검에서 샤프트가 단단하게 나왔습니다. 페이스가 덜 닫힐 수 있습니다.'); }
+  return { seen, check: WHY[t].map(x => mirrorTxt(x, s.hand)) };
+}
+function drawShot() {
+  $('#shotSeg').innerHTML = Object.keys(SHOTS).map(k => `<button data-shot="${k}" class="${S.shot === k ? 'on' : ''}">${SHOTS[k]}</button>`).join('');
+  $$('#shotSeg button').forEach(b => b.onclick = () => { S.shot = S.shot === b.dataset.shot ? null : b.dataset.shot; drawShot(); });
+  const c = S.shot && shotCauses(S);
+  $('#shotOut').innerHTML = !S.shot ? '' : S.shot === 'ok' ? '<div class="m" style="margin-top:12px">좋습니다. 이 스윙이 마음에 들면 「내 베스트로 등록」을 눌러 두세요.</div>'
+    : `<div class="ftip"><b>이번 측정과 맞는 원인</b>${c.seen.length ? `<ul class="guide">${c.seen.map(x => `<li>${x}</li>`).join('')}</ul>` : '<div class="sub">측정값에서는 뚜렷한 원인이 보이지 않습니다.</div>'}</div><div class="ftip"><b>직접 확인할 것</b><ul class="guide">${c.check.map(x => `<li>${x}</li>`).join('')}</ul><div class="sub" style="margin-top:6px">카메라로는 페이스와 손목을 볼 수 없어 흔한 원인을 적었습니다.</div></div>`;
+}
+
+/* ================= question text for any AI chat (nothing is sent by the app) ================= */
+function aiText() {
+  const R = refOf(S), L = ['골프 스윙을 휴대폰 앱으로 측정한 값입니다. 아마추어가 이해할 수 있게 가장 먼저 고칠 것 한 가지와 연습 방법 두 가지를 알려 주세요. 측정값으로 알 수 없는 것은 모른다고 말해 주세요.', '',
+    `촬영: ${S.view === 'front' ? '정면' : '측면(손 뒤쪽)'} · ${R.label} · ${S.hand === 'L' ? '왼손잡이' : '오른손잡이'}`, `비교 대상: ${R.mine ? '내가 가장 잘 친 스윙' : '참고 영상의 스윙 하나'}`];
+  for (const i of S.J.items) L.push(`- ${i.name}: ${i.val}${i.g >= 0 ? ' → ' + ['많이 다름', '조금 다름', '비슷함'][i.g] : ''}`);
+  if (S.shot) L.push(`공의 결과: ${SHOTS[S.shot]}`);
+  const f = clubCheck(USER.fit); if (f) { L.push('클럽 점검:'); f.rows.filter(r => r[3] >= 0).forEach(r => L.push(`- ${r[0]}: ${r[1]} → ${r[2]}`)); }
+  L.push('', '내 질문: '); return L.join('\n');
+}
+$('#aiBtn').onclick = async () => { const t = aiText(); try { await navigator.clipboard.writeText(t); toast('복사했습니다. 쓰시는 AI 채팅에 붙여 넣으세요'); } catch (e) { prompt('아래 글을 길게 눌러 복사하세요', t); } };
+
+/* ================= change over time ================= */
+let trRef = 'iron', trView = 'side';
+function openTrend() { const h = loadHist()[0]; if (h) { trRef = h.ref; trView = h.view || 'side'; } show('trend'); renderHistory(); drawTrend(); }
+$('#trendOpen').onclick = openTrend;
+$$('#trRef button').forEach(b => b.onclick = () => { trRef = b.dataset.tr; drawTrend(); });
+$$('#trView button').forEach(b => b.onclick = () => { trView = b.dataset.tv; drawTrend(); });
+function lineChart(id, pts, lo, hi, ref, unit) {
+  const c = $(id), dpr = window.devicePixelRatio || 1, w = c.clientWidth || 320, h = 170; c.width = w * dpr; c.height = h * dpr;
+  const x = c.getContext('2d'); x.scale(dpr, dpr); x.font = '13px sans-serif'; const X = i => pts.length < 2 ? w / 2 : 34 + i * (w - 62) / (pts.length - 1), Y = v => h - 26 - (Math.min(hi, Math.max(lo, v)) - lo) / (hi - lo) * (h - 50);
+  x.fillStyle = '#4c5f57'; x.strokeStyle = '#cfd9d4'; x.lineWidth = 1;
+  for (const v of [lo, (lo + hi) / 2, hi]) { x.beginPath(); x.moveTo(30, Y(v)); x.lineTo(w - 8, Y(v)); x.stroke(); x.textAlign = 'right'; x.fillText(String(v), 25, Y(v) + 4); }
+  if (ref) { x.strokeStyle = '#9a6200'; x.setLineDash([5, 4]); x.beginPath(); x.moveTo(30, Y(ref)); x.lineTo(w - 8, Y(ref)); x.stroke(); x.setLineDash([]); }
+  x.strokeStyle = '#0c6a48'; x.lineWidth = 2; x.beginPath(); pts.forEach((p, i) => i ? x.lineTo(X(i), Y(p.v)) : x.moveTo(X(i), Y(p.v))); x.stroke();
+  pts.forEach((p, i) => { x.fillStyle = '#0c6a48'; x.beginPath(); x.arc(X(i), Y(p.v), 4, 0, 7); x.fill(); });
+  x.fillStyle = '#11231c'; x.textAlign = 'center'; const l = pts.length - 1; x.font = '700 15px sans-serif'; x.fillText(p2(pts[l].v) + unit, Math.min(w - 24, X(l)), Y(pts[l].v) - 10);
+  x.fillStyle = '#4c5f57'; x.font = '13px sans-serif'; const dt = p => { const d = new Date(p.d); return `${d.getMonth() + 1}/${d.getDate()}`; }; x.textAlign = l ? 'left' : 'center'; x.fillText(dt(pts[0]), l ? 26 : X(0), h - 6); if (l) { x.textAlign = 'right'; x.fillText(dt(pts[l]), w - 8, h - 6); }
+}
+const p2 = v => Number.isInteger(v) ? String(v) : v.toFixed(1);
+function drawTrend() {
+  $$('#trRef button').forEach(b => b.classList.toggle('on', b.dataset.tr === trRef)); $$('#trView button').forEach(b => b.classList.toggle('on', b.dataset.tv === trView));
+  const h = loadHist().filter(r => r.ref === trRef && (r.view || 'side') === trView).reverse().slice(-20), q = h.filter(r => okNum(r.score));
+  $('#trNone').classList.toggle('hidden', h.length > 0); $('#trBody').classList.toggle('hidden', !h.length); if (!h.length) return;
+  $('#trScoreBox').classList.toggle('hidden', !q.length); if (q.length) lineChart('#trScore', q.map(r => ({ v: r.score, d: r.date })), 0, 100, 0, '점');
+  lineChart('#trTempo', h.map(r => ({ v: r.tempo, d: r.date })), 1, 5, TEMPO_DEF, '');
+  const nm = k => NAME[k] || (FT[k] ? FT[k][0] : k), last = h.slice(-5), prev = h.slice(-10, -5), rate = (a, k) => { const z = a.map(r => (r.items || []).find(i => i.k === k)).filter(i => i && i.g >= 0); return z.length ? { n: z.length, bad: z.filter(i => i.g < 2).length } : null; };
+  const keys = [...new Set(last.flatMap(r => (r.items || []).map(i => i.k)))].filter(k => rate(last, k)).sort((a, b) => rate(last, b).bad / rate(last, b).n - rate(last, a).bad / rate(last, a).n);
+  $('#trItems').innerHTML = keys.map(k => { const a = rate(last, k), b = rate(prev, k), d = b ? a.bad / a.n - b.bad / b.n : 0;
+    return `<div class="item"><div class="dot" style="background:${a.bad === 0 ? 'var(--good)' : a.bad * 2 <= a.n ? 'var(--warn)' : 'var(--bad)'}"></div><div><div class="t">${nm(k)}</div><div class="v">최근 ${a.n}번 중 ${a.bad}번 기준에서 벗어남${b ? (d < -.01 ? ' · 전보다 나아짐' : d > .01 ? ' · 전보다 늘어남' : ' · 전과 비슷함') : ''}</div></div></div>`; }).join('') || '<div class="sub">비교할 판정이 없습니다.</div>';
+}
+syncUser();
+
+/* ================= developer mode ================= */
+let toastT = 0;
+function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2200); }
+function saveDev() { try { localStorage.setItem(DEV_KEY, JSON.stringify(DEV)); return true; } catch (e) { console.error(e); toast('저장 공간이 부족해 저장하지 못했습니다'); return false; } }
+const TH_NAME = { tempo: '템포 (비율)', headTopUp: '탑 머리 높이 (%)', headImp: '임팩트 머리 높이 (%)', hipImp: '골반 위치 (%)', spine: '상체 기울기 (°)' };
+let devFrom = 'settings', taps = 0, tapT = 0;
+const syncDevOn = () => document.body.classList.toggle('dev', DEV.on);
+$('#verLabel').onclick = () => {
+  if (DEV.on) return openDev('settings');
+  clearTimeout(tapT); tapT = setTimeout(() => taps = 0, 1500);
+  if (++taps >= 5) { taps = 0; DEV.on = true; saveDev(); syncDevOn(); toast('개발자 모드가 켜졌습니다'); openDev('settings'); }
+};
+$('#devOpen').onclick = () => openDev('settings');
+$('#devOpen2').onclick = () => openDev('result');
+$('#devBack').onclick = async () => { show(devFrom); if (devFrom === 'result') await renderResult(); else renderHistory(); };
+function openDev(from) { devFrom = from; show('dev'); fillDev(); }
+function rejudge() { applyAll(); if (S && S.K) recompute(); }
+function fillDev() {
+  $('#devTh').innerHTML = Object.keys(TH).map(k => `<div class="dth"><span>${TH_NAME[k]}</span>` + ['warn', 'bad'].map(w => `<input inputmode="decimal" data-th="${k}.${w}" value="${DEV.th[k][w]}" aria-label="${TH_NAME[k]} ${w === 'warn' ? '노랑' : '빨강'}">`).join('') + '</div>').join('');
+  $('#devTempo').value = DEV.tempo;
+  $('#cfgSide').value = DEV.side; $('#cfgDel').value = DEV.del; $('#cfgNum').checked = DEV.num;
+  const st = k => REFS_DEF[k].label + ': ' + (DEV.refs[k] ? '직접 등록' + (DEV.refs[k].date ? ' (' + DEV.refs[k].date + ')' : '') : '처음 값');
+  const ready = !!(S && S.M && S.view !== 'front');
+  $('#refState').textContent = `지금 분석한 스윙을 비교 기준으로 등록합니다. 네 장면을 ◀ ▶ 로 정확히 맞춘 뒤 누르세요. 현재 ${st('iron')}, ${st('driver')}.` + (ready ? '' : ' 등록하려면 먼저 측면 영상을 분석하세요.');
+  $$('[data-mkref]').forEach(b => b.disabled = !ready);
+  $$('[data-rsref]').forEach(b => b.disabled = !DEV.refs[b.dataset.rsref]);
+  const D = diagRows(), box = $('#devDiag'); box.textContent = '';
+  for (const [a, b] of D) { const tr = box.insertRow(); tr.insertCell().textContent = a; tr.insertCell().textContent = b; }
+  $('#devLog').textContent = LOG.length ? LOG.join('\n') : '기록된 경고나 오류가 없습니다.';
+}
+function diagRows() {
+  const r = [['앱 버전', 'v' + VERSION], ['분석 엔진', `${ENG.state} · ${ENG.dev} · ${ENG.model}`]];
+  if (S && S.M) {
+    const M = S.M, n = v => v.toFixed(1), miss = S.frames.length - S.F.length;
+    r.push(['영상', `${S.vw}×${S.vh} · ${S.duration.toFixed(1)}초`], ['분석 크기', `${S.W}×${S.H}`],
+      ['분석 시간', `${(S.anaMs / 1000).toFixed(1)}초 · 장면당 ${ENG.ms.toFixed(0)}ms`],
+      ...(S.live ? [['카메라 속도', `초당 ${S.fps.toFixed(0)}장`]] : []), ['인식한 장면', `${S.F.length}/${S.frames.length}` + (miss ? ` (놓침 ${miss})` : '')],
+      ['장면 찾기', S.K.manual ? '자동 실패, 대략값' : '자동'],
+      ['장면 시각 (초)', PHK.map(k => PH_NAME[k] + ' ' + S.F[S.K[k]].t.toFixed(2)).join(' · ')],
+      ['템포', `${M.tempo.toFixed(2)} : 1`], ['탑 머리 높이', n(M.headTopDy) + '%'], ['임팩트 머리 높이', n(M.headImpDy) + '%'],
+      ['임팩트 머리 앞뒤', n(M.headImpDx) + '%'], ['임팩트 골반 위치', n(M.hipImpDx) + '%'],
+      ['상체 기울기', `${n(M.spineAddr)}° → ${n(M.spineImp)}°`], ['점수', String(shown(S.J.score))], ...(S.view === 'front' ? FRONT_NUM.map(k => [FT[k][0], n(M[k]) + (k === 'tilt' ? '°' : '%')]) : []));
+  } else r.push(['측정값', '이번에 분석한 영상이 없습니다']);
+  if (SW.length || LIVE.miss.length || LIVE.fail) r.push(['실시간 시험', `인식 ${SW.length}회 · 못 읽음 ${LIVE.fail}회 · 스윙으로 보지 않음 ${LIVE.miss.length}회`], ['스윙별 손 속도', SW.map(s => s.peak.toFixed(1)).join(', ') || '-'], ['제외한 손 속도', LIVE.miss.join(', ') || '-'], ['스윙별 카메라 속도', SW.map(s => s.fps.toFixed(0)).join(', ') || '-'], ['스윙별 템포', SW.map(s => s.M.tempo.toFixed(1)).join(', ') || '-'], ['인식 기준', (USER.sens === 'soft' ? '약한 스윙도' : '보통 스윙만') + (LIVE.auto ? ' (자동으로 맞춤)' : '')]);
+  return r;
+}
+$('#thSave').onclick = () => {
+  const th = clone(DEV.th), val = i => i.value.trim() === '' ? NaN : Number(i.value.trim().replace(',', '.'));
+  for (const i of $$('[data-th]')) { const [k, w] = i.dataset.th.split('.'); th[k][w] = val(i); }
+  for (const k in th) if (!(th[k].warn > 0 && th[k].bad > th[k].warn && isFinite(th[k].bad))) { toast(TH_NAME[k] + ': 빨강 값이 노랑 값보다 커야 합니다'); return; }
+  const tp = val($('#devTempo')); if (!(tp >= 1 && tp <= 6)) { toast('기준 템포는 1~6 사이로 넣어 주세요'); return; }
+  DEV.th = th; DEV.tempo = tp; const ok = saveDev(); rejudge(); fillDev(); if (ok) toast('적용했습니다');
+};
+$('#thReset').onclick = () => { DEV.th = clone(TH_DEF); DEV.tempo = TEMPO_DEF; const ok = saveDev(); rejudge(); fillDev(); if (ok) toast('처음 값으로 되돌렸습니다'); };
+$$('[data-mkref]').forEach(b => b.onclick = () => {
+  const k = b.dataset.mkref, nm = REFS_DEF[k].label;
+  if (!confirm(`지금 분석한 스윙을 ${nm} 기준으로 등록할까요?`)) return;
+  const r = { date: new Date().toLocaleDateString('sv'), poses: S.M.poses }; for (const n of REF_NUM) r[n] = +S.M[n].toFixed(1);
+  DEV.refs[k] = clone(r); const ok = saveDev(); rejudge(); fillDev(); if (ok) toast(nm + ' 기준으로 등록했습니다');
+});
+$$('[data-rsref]').forEach(b => b.onclick = () => {
+  const k = b.dataset.rsref; if (!confirm(`${REFS_DEF[k].label} 기준을 처음 값으로 되돌릴까요? 등록한 기준은 지워집니다.`)) return;
+  delete DEV.refs[k]; const ok = saveDev(); rejudge(); fillDev(); if (ok) toast('처음 값으로 되돌렸습니다');
+});
+$('#cfgSide').onchange = e => { DEV.side = +e.target.value; saveDev(); };
+$('#cfgNum').onchange = e => { DEV.num = e.target.checked; saveDev(); };
+function reloadEngine() { const old = landmarkerP; landmarkerP = null; if (old) old.then(l => l.close()).catch(() => {}); ENG.state = '준비 중'; const c = $('#engineChip'); c.textContent = '분석 엔진 준비 중…'; c.className = 'chip'; getLandmarker().catch(() => {}).then(() => { if ($('#dev').classList.contains('on')) fillDiagOnly(); }); }
+function fillDiagOnly() { const box = $('#devDiag'); box.textContent = ''; for (const [a, b] of diagRows()) { const tr = box.insertRow(); tr.insertCell().textContent = a; tr.insertCell().textContent = b; } }
+$('#cfgDel').onchange = e => { DEV.del = e.target.value; saveDev(); reloadEngine(); fillDiagOnly(); };
+$('#diagCopy').onclick = async () => {
+  const txt = diagRows().map(r => r.join(': ')).join('\n') + '\n기기: ' + navigator.userAgent + '\n\n[오류 기록]\n' + (LOG.join('\n') || '없음');
+  try { await navigator.clipboard.writeText(txt); toast('복사했습니다'); } catch (e) { toast('복사하지 못했습니다'); }
+};
+$('#dataOut').onclick = async () => {
+  const name = `GolfMentor_data_${new Date().toLocaleDateString('sv').replace(/-/g, '')}.json`;
+  const f = new File([JSON.stringify({ app: 'golf-mentor', version: VERSION, dev: DEV, user: USER, history: loadHist() })], name, { type: 'application/json' });
+  // home-screen apps on iPhone handle the share sheet better than a download link
+  if (matchMedia('(pointer:coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+};
+/* history from a file goes into innerHTML, so accept plain numbers and jpeg thumbnails only */
+function cleanHist(h) {
+  return (Array.isArray(h) ? h : []).filter(r => r && !isNaN(new Date(r.date)) && REFS_DEF[r.ref] && (okNum(r.score) || r.score === null) && okNum(r.tempo) && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]*$/.test(r.thumb))
+    .map(r => { const nums = o => Object.fromEntries(Object.entries(o || {}).filter(([k, v]) => /^\w+$/.test(k) && okNum(v)));
+      return { view: r.view === 'front' ? 'front' : 'side', ...(r.shot in SHOTS ? { shot: r.shot } : {}), ...(okNum(r.live) ? { live: r.live } : {}), date: new Date(r.date).toISOString(), ref: r.ref, score: r.score, tempo: r.tempo, items: (Array.isArray(r.items) ? r.items : []).filter(x => x && okNum(x.g)).map(x => ({ k: String(x.k), g: x.g })), screen: nums(r.screen), thumb: r.thumb, m: nums(r.m) }; });
+}
+$('#dataIn').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  let d; try { d = JSON.parse(await f.text()); } catch (x) { d = null; }
+  if (!d || d.app !== 'golf-mentor') { toast('Golf Mentor에서 내보낸 파일이 아닙니다'); return; }
+  const inc = cleanHist(d.history);
+  if (!confirm(`기록 ${inc.length}개를 합치고, 설정과 기준 스윙은 파일 내용으로 바꿀까요?`)) return;
+  const seen = new Set(), all = loadHist().concat(inc).filter(r => !seen.has(r.date) && seen.add(r.date)).sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 40);
+  try { localStorage.setItem(HIST_KEY, JSON.stringify(all)); } catch (x) { toast('저장 공간이 부족해 가져오지 못했습니다'); return; }
+  const del = DEV.del; const wasOn = DEV.on; DEV = cleanDev(d.dev); DEV.on = wasOn; if (d.user) { USER = cleanUser(d.user); saveUser(); syncUser(); } const ok = saveDev(); rejudge(); if (DEV.del !== del) reloadEngine(); if (cur === 'dev') fillDev(); renderHistory(); if (ok) toast('가져왔습니다');
+};
+$('#histClear').onclick = () => { const n = loadHist().length; if (!n) { toast('지울 기록이 없습니다'); return; } if (!confirm(`지난 기록 ${n}개를 모두 지울까요? 되돌릴 수 없습니다.`)) return; localStorage.removeItem(HIST_KEY); renderHistory(); toast('기록을 지웠습니다'); };
+$('#devOff').onclick = () => { DEV.on = false; saveDev(); syncDevOn(); show('settings'); toast('개발자 모드를 껐습니다. 바꾼 값은 유지됩니다'); };
+syncDevOn();
+
+/* debug / test hook */
+window.__GM = { get USER() { return USER; }, viewOf, shotCauses, aiText, judgeFront, clubCheck, placeCheck, get V() { return V; }, get SW() { return SW; }, REFS, detectPhases, computeMetrics, judge, prep, get S() { return S; },
+  makeRef(label, keys, useTempo) {
+    S_W = S.W; S_H = S.H;
+    const K = keys ? Object.fromEntries(Object.entries(keys).map(([k, t]) => [k, S.F.reduce((b, f, i) => Math.abs(f.t - t) < Math.abs(S.F[b].t - t) ? i : b, 0)])) : S.K;
+    const M = computeMetrics(S.F, K);
+    return { label, tempo: useTempo ? +M.tempo.toFixed(2) : null, headTopDy: +M.headTopDy.toFixed(1), headImpDy: +M.headImpDy.toFixed(1),
+      headImpDx: +M.headImpDx.toFixed(1), hipImpDx: +M.hipImpDx.toFixed(1), spineDelta: +M.spineDelta.toFixed(1), poses: M.poses,
+      keys: Object.fromEntries(Object.entries(K).filter(([k]) => ['addr', 'top', 'imp', 'fin'].includes(k)).map(([k, i]) => [k, +S.F[i].t.toFixed(3)])) };
+  } };
+</script>
+</body>
+</html>
